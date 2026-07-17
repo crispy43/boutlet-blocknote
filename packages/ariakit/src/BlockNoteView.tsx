@@ -3,8 +3,8 @@ import {
   InlineContentSchema,
   mergeCSSClasses,
   StyleSchema,
-} from "@blocknote/core";
-import { BlockNoteViewRaw, ComponentsContext } from "@blocknote/react";
+} from "@crispy43/blocknote-core";
+import { BlockNoteViewRaw, ComponentsContext } from "@crispy43/blocknote-react";
 import { components } from "./components.js";
 
 export const BlockNoteView = <

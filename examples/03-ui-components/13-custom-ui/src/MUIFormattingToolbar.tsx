@@ -1,9 +1,9 @@
-import { Block } from "@blocknote/core";
+import { Block } from "@crispy43/blocknote-core";
 import {
   blockTypeSelectItems,
   useBlockNoteEditor,
   useEditorState,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   Done,
   FormatAlignCenter,

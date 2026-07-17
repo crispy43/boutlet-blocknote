@@ -1,4 +1,4 @@
-import { SideMenuExtension } from "@blocknote/core/extensions";
+import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
 import { FC, useMemo } from "react";
 
 import { useExtensionState } from "../../hooks/useExtension.js";

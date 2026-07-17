@@ -3,7 +3,7 @@ import {
   elementOverflow,
   SuggestionMenuProps,
   useBlockNoteEditor,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   Chip,
   List,

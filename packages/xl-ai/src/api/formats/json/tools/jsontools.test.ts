@@ -1,5 +1,5 @@
 /* eslint-disable jest/valid-title */
-import { BlockNoteEditor, expandPMRangeToWords } from "@blocknote/core";
+import { BlockNoteEditor, expandPMRangeToWords } from "@crispy43/blocknote-core";
 import { describe, expect, it } from "vitest";
 import { addOperationTestCases } from "../../../../testUtil/cases/addOperationTestCases.js";
 import { combinedOperationsTestCases } from "../../../../testUtil/cases/combinedOperationsTestCases.js";

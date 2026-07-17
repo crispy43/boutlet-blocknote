@@ -5,8 +5,8 @@ import {
   getNodeById,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
-import { TableHandlesExtension } from "@blocknote/core/extensions";
+} from "@crispy43/blocknote-core";
+import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
 import { FC, useMemo, useState } from "react";
 
 import { offset, size } from "@floating-ui/react";

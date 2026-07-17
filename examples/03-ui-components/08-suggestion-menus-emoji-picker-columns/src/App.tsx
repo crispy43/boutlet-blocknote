@@ -1,10 +1,10 @@
-import "@blocknote/core/fonts/inter.css";
+import "@crispy43/blocknote-core/fonts/inter.css";
 import {
   GridSuggestionMenuController,
   useCreateBlockNote,
-} from "@blocknote/react";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-react";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 
 export default function App() {
   // Creates a new editor instance.

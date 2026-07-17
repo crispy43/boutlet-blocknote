@@ -4,7 +4,7 @@ import {
   InlineContentSchema,
   StyleSchema,
   formatKeyboardShortcut,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { useCallback } from "react";
 import { IconType } from "react-icons";
 import {

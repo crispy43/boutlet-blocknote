@@ -1,5 +1,5 @@
-import { BlockSchema, InlineContentSchema, StyleSchema } from "@blocknote/core";
-import { FormattingToolbarExtension } from "@blocknote/core/extensions";
+import { BlockSchema, InlineContentSchema, StyleSchema } from "@crispy43/blocknote-core";
+import { FormattingToolbarExtension } from "@crispy43/blocknote-core/extensions";
 import { FC, CSSProperties, useMemo, useRef, useState, useEffect } from "react";
 
 import { useBlockNoteEditor } from "../../hooks/useBlockNoteEditor.js";

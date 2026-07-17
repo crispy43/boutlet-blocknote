@@ -1,7 +1,7 @@
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
-import { useCreateBlockNote, usePrefersColorScheme } from "@blocknote/react";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
+import { useCreateBlockNote, usePrefersColorScheme } from "@crispy43/blocknote-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import "./styles.css";

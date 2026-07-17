@@ -8,26 +8,26 @@ description: ShadCN rich text editor using BlockNote
 [shadcn/ui](https://ui.shadcn.com/) is an open-source collection of React components based on [Radix](https://radix-ui.com/) and [TailwindCSS](https://tailwindcss.com/).
 
 ```console tab="npm"
-npm install @blocknote/core @blocknote/react @blocknote/shadcn
+npm install @crispy43/blocknote-core @crispy43/blocknote-react @crispy43/blocknote-shadcn
 ```
 
 ```console tab="pnpm"
-pnpm add @blocknote/core @blocknote/react @blocknote/shadcn
+pnpm add @crispy43/blocknote-core @crispy43/blocknote-react @crispy43/blocknote-shadcn
 ```
 
 ```console tab="bun"
-bun add @blocknote/core @blocknote/react @blocknote/shadcn
+bun add @crispy43/blocknote-core @crispy43/blocknote-react @crispy43/blocknote-shadcn
 ```
 
-To use BlockNote with ShadCN, you can import `BlockNoteView` from `@blocknote/shadcn` and the stylesheet from `@blocknote/shadcn/style.css`. This version of `BlockNoteView` is expected to be used in apps that are already using ShadCN/TailwindCSS, so it does not import any of those styles itself.
+To use BlockNote with ShadCN, you can import `BlockNoteView` from `@crispy43/blocknote-shadcn` and the stylesheet from `@crispy43/blocknote-shadcn/style.css`. This version of `BlockNoteView` is expected to be used in apps that are already using ShadCN/TailwindCSS, so it does not import any of those styles itself.
 
 To ensure Tailwind generates the necessary CSS for all utility classes used by BlockNote components, make sure to add the `@source` directive to your stylesheet that imports Tailwind:
 
 ```css
 @import "tailwindcss";
 ...
-/* Path to your installed `@blocknote/shadcn` package. */
-@source "../node_modules/@blocknote/shadcn";
+/* Path to your installed `@crispy43/blocknote-shadcn` package. */
+@source "../node_modules/@crispy43/blocknote-shadcn";
 ```
 
 <Example name="basic/shadcn" />
@@ -39,8 +39,8 @@ If your app doesn't use ShadCN components and only uses TailwindCSS, you just ne
 ```css
 @import "tailwindcss";
 ...
-/* Path to your installed `@blocknote/shadcn` package. */
-@source "../node_modules/@blocknote/shadcn";
+/* Path to your installed `@crispy43/blocknote-shadcn` package. */
+@source "../node_modules/@crispy43/blocknote-shadcn";
 ...
 @custom-variant dark (&:is(.dark *));
 

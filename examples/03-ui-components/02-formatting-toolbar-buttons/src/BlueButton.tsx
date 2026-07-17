@@ -1,10 +1,10 @@
-import "@blocknote/mantine/style.css";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   useBlockNoteEditor,
   useComponentsContext,
   useEditorState,
   useSelectedBlocks,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 
 // Custom Formatting Toolbar Button to toggle blue text & background color.
 export function BlueButton() {

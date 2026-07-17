@@ -1,4 +1,4 @@
-import type { PartialBlock } from "@blocknote/core";
+import type { PartialBlock } from "@crispy43/blocknote-core";
 
 export function isEmptyParagraph(block: PartialBlock<any, any, any>) {
   return (

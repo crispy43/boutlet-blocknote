@@ -1,4 +1,4 @@
-import { PartialBlock } from "@blocknote/core";
+import { PartialBlock } from "@crispy43/blocknote-core";
 import {
   AddBlocksToolCall,
   createAddBlocksTool,

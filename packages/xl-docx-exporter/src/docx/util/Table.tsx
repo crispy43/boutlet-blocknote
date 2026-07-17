@@ -4,7 +4,7 @@ import {
   mapTableCell,
   TableContent,
   UnreachableCaseError,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import {
   Table as DocxTable,
   Paragraph,

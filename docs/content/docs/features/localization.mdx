@@ -39,8 +39,8 @@ BlockNote supports the following languages out of the box:
 To use a different language, import the desired locale and pass it to the `dictionary` option:
 
 ```tsx
-import { useCreateBlockNote, BlockNoteView } from "@blocknote/react";
-import { fr } from "@blocknote/core/locales";
+import { useCreateBlockNote, BlockNoteView } from "@crispy43/blocknote-react";
+import { fr } from "@crispy43/blocknote-core/locales";
 
 function FrenchEditor() {
   const editor = useCreateBlockNote({
@@ -56,8 +56,8 @@ function FrenchEditor() {
 You can dynamically change the language based on user preferences or your app's locale:
 
 ```tsx
-import { useCreateBlockNote, BlockNoteView } from "@blocknote/react";
-import * as locales from "@blocknote/core/locales";
+import { useCreateBlockNote, BlockNoteView } from "@crispy43/blocknote-react";
+import * as locales from "@crispy43/blocknote-core/locales";
 
 function LocalizedEditor({ language = "en" }) {
   const editor = useCreateBlockNote({
@@ -78,8 +78,8 @@ function LocalizedEditor({ language = "en" }) {
 You can customize specific text strings by extending an existing dictionary:
 
 ```tsx
-import { useCreateBlockNote, BlockNoteView } from "@blocknote/react";
-import { en } from "@blocknote/core/locales";
+import { useCreateBlockNote, BlockNoteView } from "@crispy43/blocknote-react";
+import { en } from "@crispy43/blocknote-core/locales";
 
 function CustomEditor() {
   const editor = useCreateBlockNote({
@@ -179,9 +179,9 @@ color_picker: {
 You can integrate BlockNote with popular i18n libraries like `react-i18next` or `next-intl`:
 
 ```tsx
-import { useCreateBlockNote, BlockNoteView } from "@blocknote/react";
+import { useCreateBlockNote, BlockNoteView } from "@crispy43/blocknote-react";
 import { useTranslation } from "react-i18next";
-import * as locales from "@blocknote/core/locales";
+import * as locales from "@crispy43/blocknote-core/locales";
 
 function I18nEditor() {
   const { i18n } = useTranslation();

@@ -3,8 +3,8 @@ import {
   EMPTY_CELL_WIDTH,
   mergeCSSClasses,
   PartialTableContent,
-} from "@blocknote/core";
-import { TableHandlesExtension } from "@blocknote/core/extensions";
+} from "@crispy43/blocknote-core";
+import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
 import {
   MouseEvent as ReactMouseEvent,
   ReactNode,

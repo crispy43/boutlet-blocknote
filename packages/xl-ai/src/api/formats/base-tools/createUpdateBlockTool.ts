@@ -1,4 +1,4 @@
-import { BlockNoteEditor, PartialBlock, trackPosition } from "@blocknote/core";
+import { BlockNoteEditor, PartialBlock, trackPosition } from "@crispy43/blocknote-core";
 import type { JSONSchema7 } from "json-schema";
 import { Transform } from "prosemirror-transform";
 import {

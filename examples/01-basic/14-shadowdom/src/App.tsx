@@ -1,11 +1,11 @@
-import { BlockNoteView } from "@blocknote/mantine";
-import { useCreateBlockNote } from "@blocknote/react";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { useCreateBlockNote } from "@crispy43/blocknote-react";
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
-import interCss from "@blocknote/core/fonts/inter.css?inline";
-import mantineCss from "@blocknote/mantine/style.css?inline";
+import interCss from "@crispy43/blocknote-core/fonts/inter.css?inline";
+import mantineCss from "@crispy43/blocknote-mantine/style.css?inline";
 
 function ShadowWrapper(props: { children: React.ReactNode }) {
   const host = useRef<HTMLDivElement>(null);

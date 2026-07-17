@@ -1,5 +1,5 @@
-import { mergeCSSClasses } from "@blocknote/core";
-import { CommentsExtension } from "@blocknote/core/comments";
+import { mergeCSSClasses } from "@crispy43/blocknote-core";
+import { CommentsExtension } from "@crispy43/blocknote-core/comments";
 
 import { useComponentsContext } from "../../editor/ComponentsContext.js";
 import { useCreateBlockNote } from "../../hooks/useCreateBlockNote.js";

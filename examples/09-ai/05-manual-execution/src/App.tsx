@@ -1,15 +1,15 @@
-import "@blocknote/core/fonts/inter.css";
-import { en } from "@blocknote/core/locales";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
-import { useCreateBlockNote } from "@blocknote/react";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { en } from "@crispy43/blocknote-core/locales";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@crispy43/blocknote-react";
 import {
   AIExtension,
   StreamToolExecutor,
   aiDocumentFormats,
-} from "@blocknote/xl-ai";
-import { en as aiEn } from "@blocknote/xl-ai/locales";
-import "@blocknote/xl-ai/style.css";
+} from "@crispy43/blocknote-xl-ai";
+import { en as aiEn } from "@crispy43/blocknote-xl-ai/locales";
+import "@crispy43/blocknote-xl-ai/style.css";
 
 export default function App() {
   // Creates a new editor instance.

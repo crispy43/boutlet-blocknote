@@ -3,7 +3,7 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { expect } from "vitest";
 
 import { ParseTestCase } from "./parseTestCase.js";

@@ -1,7 +1,7 @@
 import {
   DefaultInlineContentSchema,
   InlineContentMapping,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 
 export const odtInlineContentMappingForDefaultSchema: InlineContentMapping<
   DefaultInlineContentSchema,

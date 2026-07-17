@@ -3,7 +3,7 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { ColumnBlock, ColumnListBlock } from "./Columns/index.js";
 
 export const multiColumnSchema = BlockNoteSchema.create({

@@ -3,7 +3,7 @@ import {
   PartialBlock,
   isLinkInlineContent,
   isStyledTextInlineContent,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { Result } from "../../../../streamTool/streamTool.js";
 
 function validateInlineContent(content: any, editor: any): boolean {

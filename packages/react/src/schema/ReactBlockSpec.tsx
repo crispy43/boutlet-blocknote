@@ -14,7 +14,7 @@ import {
   mergeCSSClasses,
   Props,
   PropSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import {
   NodeViewProps,
   NodeViewWrapper,

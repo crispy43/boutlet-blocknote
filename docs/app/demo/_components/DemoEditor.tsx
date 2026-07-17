@@ -1,21 +1,21 @@
 "use client";
 
-import { codeBlockOptions } from "@blocknote/code-block";
+import { codeBlockOptions } from "@crispy43/blocknote-code-block";
 import {
   BlockNoteSchema,
   combineByGroup,
   createCodeBlockSpec,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import {
   CommentsExtension,
   DefaultThreadStoreAuth,
   YjsThreadStore,
-} from "@blocknote/core/comments";
-import { filterSuggestionItems } from "@blocknote/core/extensions";
-import "@blocknote/core/fonts/inter.css";
-import * as locales from "@blocknote/core/locales";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core/comments";
+import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import * as locales from "@crispy43/blocknote-core/locales";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   BlockNoteViewEditor,
   FloatingComposerController,
@@ -27,27 +27,27 @@ import {
   getDefaultReactSlashMenuItems,
   getFormattingToolbarItems,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   AIExtension,
   AIMenuController,
   AIToolbarButton,
   getAISlashMenuItems,
-} from "@blocknote/xl-ai";
-import { en as aiEnFile } from "@blocknote/xl-ai/locales";
-import "@blocknote/xl-ai/style.css";
+} from "@crispy43/blocknote-xl-ai";
+import { en as aiEnFile } from "@crispy43/blocknote-xl-ai/locales";
+import "@crispy43/blocknote-xl-ai/style.css";
 import {
   DOCXExporter,
   docxDefaultSchemaMappings,
-} from "@blocknote/xl-docx-exporter";
+} from "@crispy43/blocknote-xl-docx-exporter";
 import {
   ODTExporter,
   odtDefaultSchemaMappings,
-} from "@blocknote/xl-odt-exporter";
+} from "@crispy43/blocknote-xl-odt-exporter";
 import {
   PDFExporter,
   pdfDefaultSchemaMappings,
-} from "@blocknote/xl-pdf-exporter";
+} from "@crispy43/blocknote-xl-pdf-exporter";
 import { pdf } from "@react-pdf/renderer";
 import { DefaultChatTransport } from "ai";
 import { useTheme } from "next-themes";

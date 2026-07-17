@@ -1,4 +1,4 @@
-import { ComponentProps, useComponentsContext } from "@blocknote/react";
+import { ComponentProps, useComponentsContext } from "@crispy43/blocknote-react";
 
 // This component is used to display a selection dropdown with a label. By using
 // the useComponentsContext hook, we can create it out of existing components

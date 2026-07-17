@@ -2,14 +2,14 @@ import {
   BlockNoteSchema,
   createPageBreakBlockSpec,
   defaultBlockSpecs,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { testDocument } from "@shared/testDocument.js";
 import { BlobReader, FileEntry, TextWriter, ZipReader } from "@zip.js/zip.js";
 import { beforeAll, describe, expect, it } from "vitest";
 import xmlFormat from "xml-formatter";
 import { odtDefaultSchemaMappings } from "./defaultSchema/index.js";
 import { ODTExporter } from "./odtExporter.js";
-import { ColumnBlock, ColumnListBlock } from "@blocknote/xl-multi-column";
+import { ColumnBlock, ColumnListBlock } from "@crispy43/blocknote-xl-multi-column";
 import { partialBlocksToBlocksForTesting } from "@shared/formatConversionTestUtil.js";
 
 beforeAll(async () => {

@@ -1,5 +1,5 @@
 {
-  "name": "@blocknote/example-theming-code-block",
+  "name": "@crispy43/blocknote-example-theming-code-block",
   "description": "AUTO-GENERATED FILE, DO NOT EDIT DIRECTLY",
   "type": "module",
   "private": true,
@@ -11,17 +11,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@blocknote/ariakit": "latest",
-    "@blocknote/core": "latest",
-    "@blocknote/mantine": "latest",
-    "@blocknote/react": "latest",
-    "@blocknote/shadcn": "latest",
+    "@crispy43/blocknote-ariakit": "latest",
+    "@crispy43/blocknote-core": "latest",
+    "@crispy43/blocknote-mantine": "latest",
+    "@crispy43/blocknote-react": "latest",
+    "@crispy43/blocknote-shadcn": "latest",
     "@mantine/core": "^8.3.11",
     "@mantine/hooks": "^8.3.11",
     "@mantine/utils": "^6.0.22",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
-    "@blocknote/code-block": "latest"
+    "@crispy43/blocknote-code-block": "latest"
   },
   "devDependencies": {
     "@types/react": "^19.2.3",

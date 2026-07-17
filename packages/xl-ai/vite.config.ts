@@ -23,9 +23,9 @@ export default defineConfig((conf) => ({
           } as Record<string, string>)
         : ({
             // load live from sources with live reload working
-            "@blocknote/core": path.resolve(__dirname, "../core/src/"),
-            "@blocknote/mantine": path.resolve(__dirname, "../mantine/src/"),
-            "@blocknote/react": path.resolve(__dirname, "../react/src/"),
+            "@crispy43/blocknote-core": path.resolve(__dirname, "../core/src/"),
+            "@crispy43/blocknote-mantine": path.resolve(__dirname, "../mantine/src/"),
+            "@crispy43/blocknote-react": path.resolve(__dirname, "../react/src/"),
             "@shared": path.resolve(__dirname, "../../shared/"),
           } as Record<string, string>),
   },
@@ -60,7 +60,7 @@ export default defineConfig((conf) => ({
           source.startsWith("react-dom/") ||
           source.startsWith("prosemirror-") ||
           source.startsWith("@tiptap/") ||
-          source.startsWith("@blocknote/") ||
+          source.startsWith("@crispy43/blocknote-") ||
           source.startsWith("@shikijs/") ||
           source.startsWith("node:")
         );

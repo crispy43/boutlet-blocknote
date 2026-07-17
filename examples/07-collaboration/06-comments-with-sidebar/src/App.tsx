@@ -4,15 +4,15 @@ import {
   DefaultThreadStoreAuth,
   YjsThreadStore,
   CommentsExtension,
-} from "@blocknote/core/comments";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core/comments";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   BlockNoteViewEditor,
   FloatingComposerController,
   ThreadsSidebar,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import { useMemo, useState } from "react";
 import YPartyKitProvider from "y-partykit/provider";
 import * as Y from "yjs";

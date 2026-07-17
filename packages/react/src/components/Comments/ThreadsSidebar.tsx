@@ -1,6 +1,6 @@
-import { BlockNoteEditor, UnreachableCaseError } from "@blocknote/core";
-import { CommentsExtension } from "@blocknote/core/comments";
-import { ThreadData } from "@blocknote/core/comments";
+import { BlockNoteEditor, UnreachableCaseError } from "@crispy43/blocknote-core";
+import { CommentsExtension } from "@crispy43/blocknote-core/comments";
+import { ThreadData } from "@crispy43/blocknote-core/comments";
 import React, { FocusEvent, useCallback, useMemo } from "react";
 import { useBlockNoteEditor } from "../../hooks/useBlockNoteEditor.js";
 import { useExtension, useExtensionState } from "../../hooks/useExtension.js";

@@ -1,10 +1,10 @@
-import { mergeCSSClasses } from "@blocknote/core";
-import { filterSuggestionItems } from "@blocknote/core/extensions";
+import { mergeCSSClasses } from "@crispy43/blocknote-core";
+import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
 import {
   DefaultReactSuggestionItem,
   useComponentsContext,
   useSuggestionMenuKeyboardHandler,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   ChangeEvent,
   KeyboardEvent,

@@ -6,7 +6,7 @@ import {
   InlineContentSchema,
   StyleSchema,
   uploadToTmpFilesDotOrg_DEV_ONLY,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { afterAll, beforeAll } from "vitest";
 
 export const createTestEditor = <

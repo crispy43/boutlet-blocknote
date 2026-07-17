@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@blocknote/core";
+import { BlockNoteEditor } from "@crispy43/blocknote-core";
 
 import { testEditorSchema } from "../setupTestEnv.js";
 

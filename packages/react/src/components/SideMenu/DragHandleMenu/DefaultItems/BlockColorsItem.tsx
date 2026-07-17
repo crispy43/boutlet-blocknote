@@ -1,5 +1,5 @@
-import { blockHasType, editorHasBlockWithType } from "@blocknote/core";
-import { SideMenuExtension } from "@blocknote/core/extensions";
+import { blockHasType, editorHasBlockWithType } from "@crispy43/blocknote-core";
+import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
 import { ReactNode } from "react";
 
 import { useComponentsContext } from "../../../../editor/ComponentsContext.js";

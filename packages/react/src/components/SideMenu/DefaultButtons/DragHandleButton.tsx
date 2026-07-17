@@ -1,4 +1,4 @@
-import { SideMenuExtension } from "@blocknote/core/extensions";
+import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
 import { MdDragIndicator } from "react-icons/md";
 
 import { useComponentsContext } from "../../../editor/ComponentsContext.js";

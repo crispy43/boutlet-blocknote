@@ -1,9 +1,9 @@
-import { BlockNoteEditor } from "@blocknote/core";
+import { BlockNoteEditor } from "@crispy43/blocknote-core";
 import {
   AIExtension,
   aiDocumentFormats,
   AIMenuSuggestionItem,
-} from "@blocknote/xl-ai";
+} from "@crispy43/blocknote-xl-ai";
 import { RiApps2AddFill, RiEmotionHappyFill } from "react-icons/ri";
 
 // Custom item to make the text more informal.

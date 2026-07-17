@@ -1,6 +1,6 @@
-import { mergeCSSClasses } from "@blocknote/core";
-import { CommentsExtension } from "@blocknote/core/comments";
-import { CommentData } from "@blocknote/core/comments";
+import { mergeCSSClasses } from "@crispy43/blocknote-core";
+import { CommentsExtension } from "@crispy43/blocknote-core/comments";
+import { CommentData } from "@crispy43/blocknote-core/comments";
 import { useState } from "react";
 
 import { useDictionary } from "../../i18n/dictionary.js";

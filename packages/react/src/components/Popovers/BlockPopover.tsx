@@ -1,4 +1,4 @@
-import { getNodeById } from "@blocknote/core";
+import { getNodeById } from "@crispy43/blocknote-core";
 import { ReactNode, useMemo } from "react";
 
 import { useBlockNoteEditor } from "../../hooks/useBlockNoteEditor.js";

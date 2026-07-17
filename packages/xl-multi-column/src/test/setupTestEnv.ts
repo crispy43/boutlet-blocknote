@@ -2,7 +2,7 @@ import {
   BlockNoteEditor,
   BlockNoteSchema,
   PartialBlock,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { afterAll, beforeAll, beforeEach } from "vitest";
 
 import { ColumnBlock, ColumnListBlock } from "../blocks/Columns/index.js";

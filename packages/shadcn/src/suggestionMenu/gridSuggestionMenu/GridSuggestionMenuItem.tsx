@@ -1,5 +1,5 @@
-import { assertEmpty } from "@blocknote/core";
-import { ComponentProps, elementOverflow, mergeRefs } from "@blocknote/react";
+import { assertEmpty } from "@crispy43/blocknote-core";
+import { ComponentProps, elementOverflow, mergeRefs } from "@crispy43/blocknote-react";
 import { forwardRef, useEffect, useRef } from "react";
 
 import { cn } from "../../lib/utils.js";

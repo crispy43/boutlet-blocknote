@@ -6,8 +6,8 @@ import {
   Tooltip as MantineTooltip,
 } from "@mantine/core";
 
-import { assertEmpty, isSafari } from "@blocknote/core";
-import { ComponentProps } from "@blocknote/react";
+import { assertEmpty, isSafari } from "@crispy43/blocknote-core";
+import { ComponentProps } from "@crispy43/blocknote-react";
 import { forwardRef, useState } from "react";
 
 export const TooltipContent = (props: {

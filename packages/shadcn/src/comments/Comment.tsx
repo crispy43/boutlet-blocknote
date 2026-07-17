@@ -1,9 +1,9 @@
-import { assertEmpty } from "@blocknote/core";
+import { assertEmpty } from "@crispy43/blocknote-core";
 import {
   ComponentProps,
   useDictionary,
   useFocusWithin,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import { forwardRef, useState } from "react";
 
 import { cn } from "../lib/utils.js";

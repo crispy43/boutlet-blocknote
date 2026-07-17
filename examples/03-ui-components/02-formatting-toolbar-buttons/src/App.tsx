@@ -1,6 +1,6 @@
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   BasicTextStyleButton,
   BlockTypeSelect,
@@ -14,7 +14,7 @@ import {
   TextAlignButton,
   UnnestBlockButton,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 
 import { BlueButton } from "./BlueButton";
 

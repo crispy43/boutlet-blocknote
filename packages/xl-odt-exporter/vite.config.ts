@@ -19,9 +19,9 @@ export default defineConfig((conf) => ({
           } as Record<string, string>)
         : ({
             "@shared": path.resolve(__dirname, "../../shared/"),
-            "@blocknote/core": path.resolve(__dirname, "../core/src/"),
-            "@blocknote/react": path.resolve(__dirname, "../react/src/"),
-            "@blocknote/xl-multi-column": path.resolve(
+            "@crispy43/blocknote-core": path.resolve(__dirname, "../core/src/"),
+            "@crispy43/blocknote-react": path.resolve(__dirname, "../react/src/"),
+            "@crispy43/blocknote-xl-multi-column": path.resolve(
               __dirname,
               "../xl-multi-column/src/",
             ),
@@ -52,7 +52,7 @@ export default defineConfig((conf) => ({
           source.startsWith("react-dom/") ||
           source.startsWith("prosemirror-") ||
           source.startsWith("@tiptap/") ||
-          source.startsWith("@blocknote/") ||
+          source.startsWith("@crispy43/blocknote-") ||
           source.startsWith("@shikijs/") ||
           source.startsWith("node:")
         );

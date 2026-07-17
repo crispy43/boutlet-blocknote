@@ -45,7 +45,7 @@ export default defineConfig({
           source.startsWith("react-dom/") ||
           source.startsWith("prosemirror-") ||
           source.startsWith("@tiptap/") ||
-          source.startsWith("@blocknote/") ||
+          source.startsWith("@crispy43/blocknote-") ||
           source.startsWith("@shikijs/") ||
           source.startsWith("node:")
         );

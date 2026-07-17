@@ -8,16 +8,16 @@ description: Export BlockNote documents to an email using React Email.
 It's possible to export BlockNote documents to email-compatible HTML, completely client-side.
 
 <Callout type={"info"}>
-  This feature is provided by the `@blocknote/xl-email-exporter`. `xl-` packages
+  This feature is provided by the `@crispy43/blocknote-xl-email-exporter`. `xl-` packages
   are fully open source, but released under a copyleft license. A commercial
   license for usage in closed source, proprietary products comes as part of the
   [Business subscription](/pricing).
 </Callout>
 
-First, install the `@blocknote/xl-email-exporter` packages:
+First, install the `@crispy43/blocknote-xl-email-exporter` packages:
 
 ```bash
-npm install @blocknote/xl-email-exporter
+npm install @crispy43/blocknote-xl-email-exporter
 ```
 
 Then, create an instance of the `ReactEmailExporter` class. This exposes the following methods:
@@ -26,7 +26,7 @@ Then, create an instance of the `ReactEmailExporter` class. This exposes the fol
 import {
   ReactEmailExporter,
   reactEmailDefaultSchemaMappings,
-} from "@blocknote/xl-email-exporter";
+} from "@crispy43/blocknote-xl-email-exporter";
 
 // Create the exporter
 const exporter = new ReactEmailExporter(
@@ -63,8 +63,8 @@ import React from "react";
 import {
   ReactEmailExporter,
   reactEmailDefaultSchemaMappings,
-} from "@blocknote/xl-email-exporter";
-import { BlockNoteEditor } from "@blocknote/core";
+} from "@crispy43/blocknote-xl-email-exporter";
+import { BlockNoteEditor } from "@crispy43/blocknote-core";
 import { Text, Container } from "@react-email/components";
 
 const editor = BlockNoteEditor.create();
@@ -101,7 +101,7 @@ If you're using a [custom schema](/docs/features/custom-schemas) in your editor,
 For example, use the following code in case your schema has an `extraBlock` type:
 
 ```typescript
-import { ReactEmailExporter, reactEmailDefaultSchemaMappings } from "@blocknote/xl-email-exporter";
+import { ReactEmailExporter, reactEmailDefaultSchemaMappings } from "@crispy43/blocknote-xl-email-exporter";
 import { Text } from "@react-email/components";
 
 new ReactEmailExporter(schema, {
@@ -127,7 +127,7 @@ const defaultOptions = {
   // by default, this calls a BlockNote hosted server-side proxy to resolve files
   resolveFileUrl: corsProxyResolveFileUrl,
   // the colors to use in the email for things like highlighting, background colors and font colors.
-  colors: COLORS_DEFAULT, // defaults from @blocknote/core
+  colors: COLORS_DEFAULT, // defaults from @crispy43/blocknote-core
 };
 ```
 
@@ -139,7 +139,7 @@ Want to tweak the default styles of the email? You can use `reactEmailDefaultSch
 import {
   ReactEmailExporter,
   reactEmailDefaultSchemaMappingsWithStyles,
-} from "@blocknote/xl-email-exporter";
+} from "@crispy43/blocknote-xl-email-exporter";
 import { Text } from "@react-email/components";
 
 const { blockMapping, inlineContentMapping, styleMapping } =

@@ -8,7 +8,7 @@ import {
   StyleSchema,
   createExternalHTMLExporter,
   createInternalHTMLSerializer,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import {
   addIdsToBlocks,
   partialBlocksToBlocksForTesting,
@@ -17,7 +17,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { multiColumnSchemaTestCases } from "./testCases.js";
 
-// TODO: code same from @blocknote/core, maybe create separate test util package
+// TODO: code same from @crispy43/blocknote-core, maybe create separate test util package
 async function convertToHTMLAndCompareSnapshots<
   B extends BlockSchema,
   I extends InlineContentSchema,

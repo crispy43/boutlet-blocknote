@@ -1,8 +1,8 @@
-import { PartialBlock } from "@blocknote/core";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
-import { useCreateBlockNote } from "@blocknote/react";
+import { PartialBlock } from "@crispy43/blocknote-core";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@crispy43/blocknote-react";
 
 // Component that creates & renders a BlockNote editor.
 function Editor(props: { initialContent?: PartialBlock[] }) {

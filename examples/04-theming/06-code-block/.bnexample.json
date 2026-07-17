@@ -4,6 +4,6 @@
   "author": "nperez0111",
   "tags": ["Basic"],
   "dependencies": {
-    "@blocknote/code-block": "latest"
+    "@crispy43/blocknote-code-block": "latest"
   }
 }

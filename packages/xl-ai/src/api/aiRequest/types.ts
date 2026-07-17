@@ -1,4 +1,4 @@
-import { Block, BlockNoteEditor } from "@blocknote/core";
+import { Block, BlockNoteEditor } from "@crispy43/blocknote-core";
 import { StreamTool } from "../../streamTool/streamTool.js";
 import { DocumentStateBuilder } from "../formats/DocumentStateBuilder.js";
 

@@ -1,4 +1,4 @@
-import { BlockNoteEditor, insertBlocks, PartialBlock } from "@blocknote/core";
+import { BlockNoteEditor, insertBlocks, PartialBlock } from "@crispy43/blocknote-core";
 import type { JSONSchema7 } from "json-schema";
 import {
   AgentStep,

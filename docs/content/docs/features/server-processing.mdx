@@ -6,12 +6,12 @@ path: /docs/server-side-processing
 
 # Server-side Processing
 
-While you can use the `BlockNoteEditor` on the client side, you can also use `ServerBlockNoteEditor` from `@blocknote/server-util` to process BlockNote documents on the server.
+While you can use the `BlockNoteEditor` on the client side, you can also use `ServerBlockNoteEditor` from `@crispy43/blocknote-server-util` to process BlockNote documents on the server.
 
 For example, use the following code to convert a BlockNote document to HTML on the server:
 
 ```tsx
-import { ServerBlockNoteEditor } from "@blocknote/server-util";
+import { ServerBlockNoteEditor } from "@crispy43/blocknote-server-util";
 
 const editor = ServerBlockNoteEditor.create();
 const html = await editor.blocksToFullHTML(blocks);

@@ -1,10 +1,10 @@
-import type { BlockNoteEditor } from "@blocknote/core";
+import type { BlockNoteEditor } from "@crispy43/blocknote-core";
 import {
   UniqueID,
   createExtension,
   getBlockInfo,
   nodeToBlock,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { Plugin } from "prosemirror-state";
 import type { EditorView } from "prosemirror-view";
 import { detectEdgePosition } from "./multiColumnDropCursor.js";

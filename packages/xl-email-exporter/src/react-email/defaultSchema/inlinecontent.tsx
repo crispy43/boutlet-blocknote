@@ -2,7 +2,7 @@ import {
   DefaultInlineContentSchema,
   DefaultStyleSchema,
   InlineContentMapping,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { Link } from "@react-email/components";
 
 // Define the styles interface for configurable Link components

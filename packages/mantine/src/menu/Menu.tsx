@@ -3,8 +3,8 @@ import {
   Menu as MantineMenu,
 } from "@mantine/core";
 
-import { assertEmpty } from "@blocknote/core";
-import { ComponentProps } from "@blocknote/react";
+import { assertEmpty } from "@crispy43/blocknote-core";
+import { ComponentProps } from "@crispy43/blocknote-react";
 import { createContext, forwardRef, useContext } from "react";
 
 const SubMenuContext = createContext<

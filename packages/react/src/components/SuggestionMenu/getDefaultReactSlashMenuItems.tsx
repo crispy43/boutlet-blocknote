@@ -3,8 +3,8 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
-import { getDefaultSlashMenuItems } from "@blocknote/core/extensions";
+} from "@crispy43/blocknote-core";
+import { getDefaultSlashMenuItems } from "@crispy43/blocknote-core/extensions";
 import {
   RiCodeBlock,
   RiEmotionFill,

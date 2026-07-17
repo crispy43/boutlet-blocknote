@@ -1,4 +1,4 @@
-import { BlockNoteSchema, createInlineContentSpec } from "@blocknote/core";
+import { BlockNoteSchema, createInlineContentSpec } from "@crispy43/blocknote-core";
 
 export const mention = createInlineContentSpec(
   {

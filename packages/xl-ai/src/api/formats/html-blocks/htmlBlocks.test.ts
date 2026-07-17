@@ -5,7 +5,7 @@ import path from "path";
 import { afterAll, afterEach, beforeAll, describe, it } from "vitest";
 import { testAIModels } from "../../../testUtil/testAIModels.js";
 
-import { BlockNoteEditor } from "@blocknote/core";
+import { BlockNoteEditor } from "@crispy43/blocknote-core";
 import { StreamToolExecutor } from "../../../streamTool/StreamToolExecutor.js";
 import { ClientSideTransport } from "../../../streamTool/vercelAiSdk/clientside/ClientSideTransport.js";
 import { generateSharedTestCases } from "../tests/sharedTestCases.js";

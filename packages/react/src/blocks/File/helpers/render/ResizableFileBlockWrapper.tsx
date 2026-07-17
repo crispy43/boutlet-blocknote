@@ -1,4 +1,4 @@
-import { BlockConfig, FileBlockConfig } from "@blocknote/core";
+import { BlockConfig, FileBlockConfig } from "@crispy43/blocknote-core";
 import { ReactNode, useCallback, useEffect, useRef, useState } from "react";
 
 import { useUploadLoading } from "../../../../hooks/useUploadLoading.js";

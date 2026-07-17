@@ -1,3 +1,3 @@
-### @blocknote/core/src/@util
+### @crispy43/blocknote-core/src/@util
 
 Contains generic utility files with helper functions / classes.

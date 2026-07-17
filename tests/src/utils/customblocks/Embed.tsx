@@ -1,4 +1,4 @@
-import { BlockNoteEditor, addNodeAndExtensionsToSpec } from "@blocknote/core";
+import { BlockNoteEditor, addNodeAndExtensionsToSpec } from "@crispy43/blocknote-core";
 
 import { RiLayout5Fill } from "react-icons/ri";
 

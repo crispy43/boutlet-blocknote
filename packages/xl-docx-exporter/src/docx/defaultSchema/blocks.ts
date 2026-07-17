@@ -6,7 +6,7 @@ import {
   DefaultProps,
   StyledText,
   UnreachableCaseError,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { getImageDimensions } from "@shared/util/imageUtil.js";
 import {
   CheckBox,
@@ -23,7 +23,7 @@ import {
   TextRun,
 } from "docx";
 import { Table } from "../util/Table.js";
-import { multiColumnSchema } from "@blocknote/xl-multi-column";
+import { multiColumnSchema } from "@crispy43/blocknote-xl-multi-column";
 
 function blockPropsToStyles(
   props: Partial<DefaultProps>,

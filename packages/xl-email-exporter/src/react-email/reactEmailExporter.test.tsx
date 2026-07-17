@@ -10,7 +10,7 @@ import {
   defaultBlockSpecs,
   defaultInlineContentSpecs,
   defaultStyleSpecs,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { testDocument } from "@shared/testDocument.js";
 
 describe("react email exporter", () => {

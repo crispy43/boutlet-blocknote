@@ -4,7 +4,7 @@
   "author": "jmarbutt",
   "tags": [""],
   "dependencies": {
-    "@blocknote/xl-email-exporter": "latest",
+    "@crispy43/blocknote-xl-email-exporter": "latest",
     "@react-email/render": "^2.0.4"
   },
   "pro": true

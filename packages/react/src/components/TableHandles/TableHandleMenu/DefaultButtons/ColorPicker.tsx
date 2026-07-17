@@ -6,8 +6,8 @@ import {
   isTableCell,
   mapTableCell,
   StyleSchema,
-} from "@blocknote/core";
-import { TableHandlesExtension } from "@blocknote/core/extensions";
+} from "@crispy43/blocknote-core";
+import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
 
 import { useComponentsContext } from "../../../../editor/ComponentsContext.js";
 import { useBlockNoteEditor } from "../../../../hooks/useBlockNoteEditor.js";

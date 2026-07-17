@@ -1,5 +1,5 @@
-import { BlockNoteEditor, defaultProps } from "@blocknote/core";
-import { createReactBlockSpec } from "@blocknote/react";
+import { BlockNoteEditor, defaultProps } from "@crispy43/blocknote-core";
+import { createReactBlockSpec } from "@crispy43/blocknote-react";
 import { RiImage2Fill } from "react-icons/ri";
 
 export const ReactImage = createReactBlockSpec(

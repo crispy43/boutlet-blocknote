@@ -4,7 +4,7 @@ const template = (project: Project) => `@import "tailwindcss";
 @import "tw-animate-css";
 
 /* Code below needed for ShadCN examples, check docs for more info. */
-@source "./node_modules/@blocknote/shadcn";
+@source "./node_modules/@crispy43/blocknote-shadcn";
 
 @custom-variant dark (&:is(.dark *));
 

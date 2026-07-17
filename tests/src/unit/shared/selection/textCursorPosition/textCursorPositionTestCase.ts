@@ -3,7 +3,7 @@ import {
   InlineContentSchema,
   PartialBlock,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 
 export type TextCursorPositionTestCase<
   B extends BlockSchema,

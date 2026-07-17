@@ -1,13 +1,13 @@
 {
-  "name": "@blocknote/shadcn",
-  "homepage": "https://github.com/TypeCellOS/BlockNote",
+  "name": "@crispy43/blocknote-shadcn",
+  "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [
     "*.css"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TypeCellOS/BlockNote.git",
+    "url": "git+https://github.com/crispy43/boutlet-blocknote.git",
     "directory": "packages/shadcn"
   },
   "license": "MPL-2.0",
@@ -56,8 +56,8 @@
     "clean": "rimraf dist && rimraf types"
   },
   "dependencies": {
-    "@blocknote/core": "0.47.3",
-    "@blocknote/react": "0.47.3",
+    "@crispy43/blocknote-core": "0.47.3",
+    "@crispy43/blocknote-react": "0.47.3",
     "@radix-ui/react-avatar": "^1.1.10",
     "@radix-ui/react-dropdown-menu": "^2.1.16",
     "@radix-ui/react-label": "^2.1.7",
@@ -99,5 +99,8 @@
     "extends": [
       "../../.eslintrc.json"
     ]
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

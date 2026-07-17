@@ -3,7 +3,7 @@ import {
   expandPMRangeToWords,
   getBlockInfo,
   getNodeById,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { Fragment, Slice } from "prosemirror-model";
 import { ReplaceStep, Transform } from "prosemirror-transform";
 import { describe, expect, it } from "vitest";

@@ -1,4 +1,4 @@
-import { Block } from "@blocknote/core";
+import { Block } from "@crispy43/blocknote-core";
 
 export async function convertBlocks<T>(
   source: Block<any, any, any>[],

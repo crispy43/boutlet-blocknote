@@ -1,5 +1,5 @@
-import { getColspan, getRowspan, mergeCSSClasses } from "@blocknote/core";
-import { TableHandlesExtension } from "@blocknote/core/extensions";
+import { getColspan, getRowspan, mergeCSSClasses } from "@crispy43/blocknote-core";
+import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
 import { ReactNode, useMemo, useState } from "react";
 
 import { MdDragIndicator } from "react-icons/md";

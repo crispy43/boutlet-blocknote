@@ -1,11 +1,11 @@
-import {} from "@blocknote/core";
-import { SideMenuExtension } from "@blocknote/core/extensions";
+import {} from "@crispy43/blocknote-core";
+import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
 import {
   SideMenuProps,
   useBlockNoteEditor,
   useExtension,
   useExtensionState,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import { Delete, DragIndicator } from "@mui/icons-material";
 import {
   Box,

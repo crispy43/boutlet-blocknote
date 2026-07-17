@@ -5,8 +5,8 @@ import {
   DefaultProps,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
-import { FormattingToolbarExtension } from "@blocknote/core/extensions";
+} from "@crispy43/blocknote-core";
+import { FormattingToolbarExtension } from "@crispy43/blocknote-core/extensions";
 import { flip, offset, shift } from "@floating-ui/react";
 import { FC, useMemo } from "react";
 

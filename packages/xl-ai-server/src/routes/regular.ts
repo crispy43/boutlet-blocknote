@@ -3,7 +3,7 @@ import {
   aiDocumentFormats,
   injectDocumentStateMessages,
   toolDefinitionsToToolSet,
-} from "@blocknote/xl-ai/server";
+} from "@crispy43/blocknote-xl-ai/server";
 import { convertToModelMessages, streamText } from "ai";
 import { Hono } from "hono";
 

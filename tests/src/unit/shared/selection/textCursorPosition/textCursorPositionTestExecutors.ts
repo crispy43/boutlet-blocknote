@@ -4,7 +4,7 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 
 import { TextCursorPositionTestCase } from "./textCursorPositionTestCase.js";
 import { initTestEditor } from "../../testUtil.js";

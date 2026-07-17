@@ -1,16 +1,16 @@
 import {
   BlockNoteSchema,
   defaultInlineContentSpecs,
-} from "@blocknote/core";
-import { filterSuggestionItems } from "@blocknote/core/extensions";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core";
+import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   DefaultReactSuggestionItem,
   SuggestionMenuController,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 
 import { Mention } from "./Mention";
 

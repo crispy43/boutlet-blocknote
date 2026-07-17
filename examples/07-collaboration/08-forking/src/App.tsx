@@ -1,13 +1,13 @@
-import "@blocknote/core/fonts/inter.css";
-import {} from "@blocknote/core";
-import { ForkYDocExtension } from "@blocknote/core/extensions";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import {} from "@crispy43/blocknote-core";
+import { ForkYDocExtension } from "@crispy43/blocknote-core/extensions";
 import {
   useCreateBlockNote,
   useExtension,
   useExtensionState,
-} from "@blocknote/react";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-react";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import YPartyKitProvider from "y-partykit/provider";
 import * as Y from "yjs";
 

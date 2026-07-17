@@ -9,7 +9,7 @@ import {
   createStyleSpec,
   defaultProps,
   parseDefaultProps,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 
 // BLOCKS ----------------------------------------------------------------------
 

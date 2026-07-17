@@ -3,13 +3,13 @@ import {
   blockHasType,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import {
   useBlockNoteEditor,
   useComponentsContext,
   useDictionary,
   useSelectedBlocks,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import { useEffect, useState } from "react";
 
 import { RiImageEditFill } from "react-icons/ri";

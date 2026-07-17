@@ -1,4 +1,4 @@
-import { BlockNoteEditor, getBlockInfo, getNodeById } from "@blocknote/core";
+import { BlockNoteEditor, getBlockInfo, getNodeById } from "@crispy43/blocknote-core";
 import { AIExtension } from "../../AIExtension.js";
 import { getEditorWithBlockFormatting } from "./editors/blockFormatting.js";
 import { getEditorWithFormattingAndMentions } from "./editors/formattingAndMentions.js";

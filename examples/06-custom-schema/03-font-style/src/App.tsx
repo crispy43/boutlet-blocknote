@@ -1,7 +1,7 @@
-import { BlockNoteSchema, defaultStyleSpecs } from "@blocknote/core";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+import { BlockNoteSchema, defaultStyleSpecs } from "@crispy43/blocknote-core";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   BasicTextStyleButton,
   BlockTypeSelect,
@@ -17,7 +17,7 @@ import {
   useBlockNoteEditor,
   useComponentsContext,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 
 import { RiText } from "react-icons/ri";
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { BlockNoteContext } from "@blocknote/react";
+import { BlockNoteContext } from "@crispy43/blocknote-react";
 import { DynamicCodeBlock } from "fumadocs-ui/components/dynamic-codeblock";
 import { Tab, Tabs } from "fumadocs-ui/components/tabs";
 import { useTheme } from "next-themes";

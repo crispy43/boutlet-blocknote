@@ -1,10 +1,10 @@
-import {} from "@blocknote/core";
-import { SideMenuExtension } from "@blocknote/core/extensions";
+import {} from "@crispy43/blocknote-core";
+import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
 import {
   useBlockNoteEditor,
   useComponentsContext,
   useExtensionState,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import { ReactNode } from "react";
 
 export function ResetBlockTypeItem(props: { children: ReactNode }) {

@@ -1,4 +1,4 @@
-import { useBlockNoteContext } from "@blocknote/react";
+import { useBlockNoteContext } from "@crispy43/blocknote-react";
 
 import { getAIDictionary } from "../i18n/dictionary.js";
 

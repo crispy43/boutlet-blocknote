@@ -1,6 +1,6 @@
 {
-  "name": "@blocknote/xl-ai-server",
-  "homepage": "https://github.com/TypeCellOS/BlockNote",
+  "name": "@crispy43/blocknote-xl-ai-server",
+  "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": true,
   "license": "GPL-3.0 OR PROPRIETARY",
   "version": "0.47.3",
@@ -49,7 +49,7 @@
     "@ai-sdk/mistral": "^3.0.2",
     "@ai-sdk/openai": "^3.0.2",
     "@ai-sdk/openai-compatible": "^2.0.2",
-    "@blocknote/xl-ai": "0.47.3",
+    "@crispy43/blocknote-xl-ai": "0.47.3",
     "@hono/node-server": "^1.19.5",
     "ai": "^6.0.5",
     "hono": "^4.10.3"

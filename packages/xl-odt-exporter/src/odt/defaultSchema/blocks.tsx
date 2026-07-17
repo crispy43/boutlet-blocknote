@@ -7,9 +7,9 @@ import {
   mapTableCell,
   StyledText,
   TableCell,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { ODTExporter } from "../odtExporter.js";
-import { multiColumnSchema } from "@blocknote/xl-multi-column";
+import { multiColumnSchema } from "@crispy43/blocknote-xl-multi-column";
 
 export const getTabs = (nestingLevel: number) => {
   return Array.from({ length: nestingLevel }, () => <text:tab />);

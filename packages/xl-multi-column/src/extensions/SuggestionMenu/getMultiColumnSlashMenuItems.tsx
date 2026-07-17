@@ -3,9 +3,9 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
-import { insertOrUpdateBlockForSlashMenu } from "@blocknote/core/extensions";
-import { DefaultReactSuggestionItem } from "@blocknote/react";
+} from "@crispy43/blocknote-core";
+import { insertOrUpdateBlockForSlashMenu } from "@crispy43/blocknote-core/extensions";
+import { DefaultReactSuggestionItem } from "@crispy43/blocknote-react";
 import { TbColumns2, TbColumns3 } from "react-icons/tb";
 
 import { multiColumnSchema } from "../../blocks/schema.js";

@@ -1,10 +1,10 @@
 "use client";
 
 import { useYDoc, useYjsProvider, YDocProvider } from "@y-sweet/react";
-import { useCreateBlockNote } from "@blocknote/react";
-import { BlockNoteView } from "@blocknote/mantine";
+import { useCreateBlockNote } from "@crispy43/blocknote-react";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
 
-import "@blocknote/mantine/style.css";
+import "@crispy43/blocknote-mantine/style.css";
 
 export default function App() {
   const docId = "my-blocknote-document";

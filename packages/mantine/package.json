@@ -1,13 +1,13 @@
 {
-  "name": "@blocknote/mantine",
-  "homepage": "https://github.com/TypeCellOS/BlockNote",
+  "name": "@crispy43/blocknote-mantine",
+  "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [
     "*.css"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TypeCellOS/BlockNote.git",
+    "url": "git+https://github.com/crispy43/boutlet-blocknote.git",
     "directory": "packages/mantine"
   },
   "license": "MPL-2.0",
@@ -61,8 +61,8 @@
     "clean": "rimraf dist && rimraf types"
   },
   "dependencies": {
-    "@blocknote/core": "0.47.3",
-    "@blocknote/react": "0.47.3",
+    "@crispy43/blocknote-core": "0.47.3",
+    "@crispy43/blocknote-react": "0.47.3",
     "react-icons": "^5.5.0"
   },
   "devDependencies": {
@@ -90,5 +90,8 @@
     "extends": [
       "../../.eslintrc.json"
     ]
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

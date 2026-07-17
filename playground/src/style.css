@@ -26,8 +26,8 @@ We can't use the preflight component as-is, which is why we import
 
 /* Tailwind only generates CSS for utility classes that it detects in the 
 application code. This tells Tailwind to also generate CSS for utility classes 
-it finds within the installed `@blocknote/shadcn` package. */
-@source "../node_modules/@blocknote/shadcn";
+it finds within the installed `@crispy43/blocknote-shadcn` package. */
+@source "../node_modules/@crispy43/blocknote-shadcn";
 
 body {
   height: auto;

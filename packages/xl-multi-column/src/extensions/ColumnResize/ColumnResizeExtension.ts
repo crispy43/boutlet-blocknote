@@ -1,5 +1,5 @@
-import { BlockNoteEditor, getNodeById } from "@blocknote/core";
-import { SideMenuExtension } from "@blocknote/core/extensions";
+import { BlockNoteEditor, getNodeById } from "@crispy43/blocknote-core";
+import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
 import { Extension } from "@tiptap/core";
 import { Node } from "prosemirror-model";
 import { Plugin, PluginKey, PluginView } from "prosemirror-state";

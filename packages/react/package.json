@@ -1,13 +1,13 @@
 {
-  "name": "@blocknote/react",
-  "homepage": "https://github.com/TypeCellOS/BlockNote",
+  "name": "@crispy43/blocknote-react",
+  "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [
     "*.css"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TypeCellOS/BlockNote.git",
+    "url": "git+https://github.com/crispy43/boutlet-blocknote.git",
     "directory": "packages/react"
   },
   "license": "MPL-2.0",
@@ -58,7 +58,7 @@
     "clean": "rimraf dist && rimraf types"
   },
   "dependencies": {
-    "@blocknote/core": "0.47.3",
+    "@crispy43/blocknote-core": "0.47.3",
     "@emoji-mart/data": "^1.2.1",
     "@floating-ui/react": "^0.27.18",
     "@floating-ui/utils": "^0.2.10",
@@ -101,5 +101,8 @@
       "../../.eslintrc.json"
     ]
   },
-  "gitHead": "d5e8c96e2ad5f6832da60bc3c9acd3f6c16c25c5"
+  "gitHead": "d5e8c96e2ad5f6832da60bc3c9acd3f6c16c25c5",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }

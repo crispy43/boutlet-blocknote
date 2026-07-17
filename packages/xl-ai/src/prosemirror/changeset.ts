@@ -1,4 +1,4 @@
-import { getNodeById, PartialBlock, updateBlockTr } from "@blocknote/core";
+import { getNodeById, PartialBlock, updateBlockTr } from "@crispy43/blocknote-core";
 import {
   Change,
   ChangeSet,

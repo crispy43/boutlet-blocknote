@@ -1,5 +1,5 @@
-import { getColspan, getRowspan, isTableCell } from "@blocknote/core";
-import { TableHandlesExtension } from "@blocknote/core/extensions";
+import { getColspan, getRowspan, isTableCell } from "@crispy43/blocknote-core";
+import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
 
 import { useComponentsContext } from "../../../../editor/ComponentsContext.js";
 import { useBlockNoteEditor } from "../../../../hooks/useBlockNoteEditor.js";

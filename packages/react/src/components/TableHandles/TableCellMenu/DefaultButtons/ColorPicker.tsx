@@ -1,5 +1,5 @@
-import { isTableCell, mapTableCell } from "@blocknote/core";
-import { TableHandlesExtension } from "@blocknote/core/extensions";
+import { isTableCell, mapTableCell } from "@crispy43/blocknote-core";
+import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
 import { ReactNode } from "react";
 
 import { useComponentsContext } from "../../../../editor/ComponentsContext.js";

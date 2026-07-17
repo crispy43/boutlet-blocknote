@@ -1,4 +1,4 @@
-import { BlockNoteEditor, removeAndInsertBlocks } from "@blocknote/core";
+import { BlockNoteEditor, removeAndInsertBlocks } from "@crispy43/blocknote-core";
 import {
   applyAgentStep,
   delayAgentStep,

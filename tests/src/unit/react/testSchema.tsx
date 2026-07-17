@@ -2,12 +2,12 @@ import {
   BlockNoteSchema,
   createPageBreakBlockSpec,
   defaultProps,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import {
   createReactBlockSpec,
   createReactInlineContentSpec,
   createReactStyleSpec,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import { createContext, useContext } from "react";
 
 // BLOCKS ----------------------------------------------------------------------

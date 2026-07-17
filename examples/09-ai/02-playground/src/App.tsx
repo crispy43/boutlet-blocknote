@@ -1,9 +1,9 @@
-import { BlockNoteEditor } from "@blocknote/core";
-import { filterSuggestionItems } from "@blocknote/core/extensions";
-import "@blocknote/core/fonts/inter.css";
-import { en } from "@blocknote/core/locales";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { en } from "@crispy43/blocknote-core/locales";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   FormattingToolbar,
   FormattingToolbarController,
@@ -14,15 +14,15 @@ import {
   useCreateBlockNote,
   useExtension,
   usePrefersColorScheme,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   AIExtension,
   AIMenuController,
   AIToolbarButton,
   getAISlashMenuItems,
-} from "@blocknote/xl-ai";
-import { en as aiEn } from "@blocknote/xl-ai/locales";
-import "@blocknote/xl-ai/style.css";
+} from "@crispy43/blocknote-xl-ai";
+import { en as aiEn } from "@crispy43/blocknote-xl-ai/locales";
+import "@crispy43/blocknote-xl-ai/style.css";
 import { Fieldset, MantineProvider } from "@mantine/core";
 import { useEffect, useState } from "react";
 

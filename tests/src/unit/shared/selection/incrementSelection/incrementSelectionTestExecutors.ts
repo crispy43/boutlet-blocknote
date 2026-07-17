@@ -3,7 +3,7 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { TextSelection } from "@tiptap/pm/state";
 import { expect } from "vitest";
 import { IncrementSelectionTestCase } from "./incrementSelectionTestCase.js";

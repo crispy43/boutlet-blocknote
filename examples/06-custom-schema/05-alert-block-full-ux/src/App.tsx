@@ -1,11 +1,11 @@
-import { BlockNoteSchema, defaultBlockSpecs } from "@blocknote/core";
+import { BlockNoteSchema, defaultBlockSpecs } from "@crispy43/blocknote-core";
 import {
   filterSuggestionItems,
   insertOrUpdateBlockForSlashMenu,
-} from "@blocknote/core/extensions";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core/extensions";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   BlockTypeSelectItem,
   FormattingToolbar,
@@ -14,7 +14,7 @@ import {
   blockTypeSelectItems,
   getDefaultReactSlashMenuItems,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 
 import { RiAlertFill } from "react-icons/ri";
 import { createAlert } from "./Alert";

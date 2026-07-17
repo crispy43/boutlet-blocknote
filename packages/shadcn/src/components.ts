@@ -1,4 +1,4 @@
-import { Components } from "@blocknote/react";
+import { Components } from "@crispy43/blocknote-react";
 
 import { Form } from "./form/Form.js";
 import { TextInput } from "./form/TextInput.js";

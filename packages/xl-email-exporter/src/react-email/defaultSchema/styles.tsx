@@ -1,4 +1,4 @@
-import { DefaultStyleSchema, StyleMapping } from "@blocknote/core";
+import { DefaultStyleSchema, StyleMapping } from "@crispy43/blocknote-core";
 import { CSSProperties } from "react";
 
 // Define the styles interface for configurable style transformations

@@ -3,7 +3,7 @@ import {
   InlineContentSchema,
   PartialBlock,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import { Node } from "@tiptap/pm/model";
 import { Selection } from "@tiptap/pm/state";
 

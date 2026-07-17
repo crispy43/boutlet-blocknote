@@ -1,5 +1,5 @@
-import { defaultProps } from "@blocknote/core";
-import { createReactBlockSpec, ToggleWrapper } from "@blocknote/react";
+import { defaultProps } from "@crispy43/blocknote-core";
+import { createReactBlockSpec, ToggleWrapper } from "@crispy43/blocknote-react";
 
 // The Toggle block that we want to add to our editor.
 export const ToggleBlock = createReactBlockSpec(

@@ -4,7 +4,7 @@
   "author": "nperez0111",
   "tags": ["Basic"],
   "dependencies": {
-    "@blocknote/code-block": "latest",
+    "@crispy43/blocknote-code-block": "latest",
     "@shikijs/core": "^3.19.0",
     "@shikijs/engine-javascript": "^3.19.0",
     "@shikijs/langs-precompiled": "^3.19.0",

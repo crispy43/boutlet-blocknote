@@ -4,11 +4,11 @@ import {
   COLORS_DEFAULT,
   combineByGroup,
   withPageBreak,
-} from "@blocknote/core";
-import { filterSuggestionItems } from "@blocknote/core/extensions";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core";
+import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   SuggestionMenuController,
   getDefaultReactSlashMenuItems,
@@ -16,11 +16,11 @@ import {
   useBlockNoteContext,
   useCreateBlockNote,
   usePrefersColorScheme,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   ReactEmailExporter,
   reactEmailDefaultSchemaMappings,
-} from "@blocknote/xl-email-exporter";
+} from "@crispy43/blocknote-xl-email-exporter";
 import { useEffect, useMemo, useState } from "react";
 
 import "./styles.css";

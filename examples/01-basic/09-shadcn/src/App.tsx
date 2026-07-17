@@ -1,7 +1,7 @@
-import "@blocknote/core/fonts/inter.css";
-import { useCreateBlockNote } from "@blocknote/react";
-import { BlockNoteView } from "@blocknote/shadcn";
-import "@blocknote/shadcn/style.css";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { useCreateBlockNote } from "@crispy43/blocknote-react";
+import { BlockNoteView } from "@crispy43/blocknote-shadcn";
+import "@crispy43/blocknote-shadcn/style.css";
 
 export default function App() {
   // Creates a new editor instance.

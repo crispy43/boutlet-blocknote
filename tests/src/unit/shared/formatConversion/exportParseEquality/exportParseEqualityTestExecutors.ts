@@ -5,7 +5,7 @@ import {
   InlineContentSchema,
   nodeToBlock,
   StyleSchema,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 import {
   addIdsToBlocks,
   partialBlocksToBlocksForTesting,

@@ -8,8 +8,8 @@ import {
   ToolbarItem as AriakitToolbarItem,
 } from "@ariakit/react";
 
-import { assertEmpty, mergeCSSClasses } from "@blocknote/core";
-import { ComponentProps } from "@blocknote/react";
+import { assertEmpty, mergeCSSClasses } from "@crispy43/blocknote-core";
+import { ComponentProps } from "@crispy43/blocknote-react";
 import { forwardRef } from "react";
 
 export const ToolbarSelect = forwardRef<

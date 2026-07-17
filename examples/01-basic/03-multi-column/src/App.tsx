@@ -1,23 +1,23 @@
 import {
   BlockNoteSchema,
   combineByGroup,
-} from "@blocknote/core";
-import { filterSuggestionItems } from "@blocknote/core/extensions";
-import * as locales from "@blocknote/core/locales";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core";
+import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
+import * as locales from "@crispy43/blocknote-core/locales";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   SuggestionMenuController,
   getDefaultReactSlashMenuItems,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   getMultiColumnSlashMenuItems,
   multiColumnDropCursor,
   locales as multiColumnLocales,
   withMultiColumn,
-} from "@blocknote/xl-multi-column";
+} from "@crispy43/blocknote-xl-multi-column";
 import { useMemo } from "react";
 export default function App() {
   // Creates a new editor instance.

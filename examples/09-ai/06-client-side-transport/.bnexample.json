@@ -5,7 +5,7 @@
   "tags": ["AI", "llm"],
   "dependencies": {
     "@ai-sdk/groq": "^3.0.2",
-    "@blocknote/xl-ai": "latest",
+    "@crispy43/blocknote-xl-ai": "latest",
     "@mantine/core": "^8.3.11",
     "ai": "^6.0.5"
   }

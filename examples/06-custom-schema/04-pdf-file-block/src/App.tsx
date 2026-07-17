@@ -1,17 +1,17 @@
-import { BlockNoteSchema, defaultBlockSpecs } from "@blocknote/core";
+import { BlockNoteSchema, defaultBlockSpecs } from "@crispy43/blocknote-core";
 import {
   filterSuggestionItems,
   insertOrUpdateBlockForSlashMenu,
-} from "@blocknote/core/extensions";
-import { en } from "@blocknote/core/locales";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core/extensions";
+import { en } from "@crispy43/blocknote-core/locales";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   SuggestionMenuController,
   getDefaultReactSlashMenuItems,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 
 import { RiFilePdfFill } from "react-icons/ri";
 

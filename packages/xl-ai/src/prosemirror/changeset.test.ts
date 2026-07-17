@@ -1,4 +1,4 @@
-import { BlockNoteEditor, expandPMRangeToWords } from "@blocknote/core";
+import { BlockNoteEditor, expandPMRangeToWords } from "@crispy43/blocknote-core";
 import { describe, expect, it } from "vitest";
 import { getEditorWithFormattingAndMentions } from "../testUtil/cases/editors/formattingAndMentions.js";
 import {

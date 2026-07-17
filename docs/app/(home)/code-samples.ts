@@ -1,7 +1,7 @@
 export const codeSamples = {
   // FeatureDX: "Bring your Design System"
-  theming: `import { useCreateBlockNote } from "@blocknote/react";
-import { ShadCNComponents } from "@blocknote/shadcn";
+  theming: `import { useCreateBlockNote } from "@crispy43/blocknote-react";
+import { ShadCNComponents } from "@crispy43/blocknote-shadcn";
 
 const editor = useCreateBlockNote();
 
@@ -28,7 +28,7 @@ return (
   // //   ^?`,
 
   // FeatureDX: "Extend Everything"
-  extend: `import { createReactBlockSpec } from "@blocknote/react";
+  extend: `import { createReactBlockSpec } from "@crispy43/blocknote-react";
 
 // Create custom blocks with React
 export const AlertBlock = createReactBlockSpec({

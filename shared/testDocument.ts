@@ -2,7 +2,7 @@ import {
   BlockNoteSchema,
   defaultBlockSpecs,
   createPageBreakBlockSpec,
-} from "@blocknote/core";
+} from "@crispy43/blocknote-core";
 
 import { partialBlocksToBlocksForTesting } from "./formatConversionTestUtil.js";
 

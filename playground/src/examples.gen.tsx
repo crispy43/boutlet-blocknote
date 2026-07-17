@@ -57,7 +57,7 @@
             "Blocks"
           ],
           "dependencies": {
-            "@blocknote/xl-multi-column": "latest"
+            "@crispy43/blocknote-xl-multi-column": "latest"
           } as any,
           "pro": true
         },
@@ -66,7 +66,7 @@
           "pathFromRoot": "examples/01-basic",
           "slug": "basic"
         },
-        "readme": "This example showcases multi-column blocks, allowing you to stack blocks next to each other. These come as part of the `@blocknote/xl-multi-column` package.\n\n**Relevant Docs:**\n\n- [Editor Setup](/docs/getting-started/editor-setup)\n- [Document Structure](/docs/foundations/document-structure)"
+        "readme": "This example showcases multi-column blocks, allowing you to stack blocks next to each other. These come as part of the `@crispy43/blocknote-xl-multi-column` package.\n\n**Relevant Docs:**\n\n- [Editor Setup](/docs/getting-started/editor-setup)\n- [Document Structure](/docs/foundations/document-structure)"
       },
       {
         "projectSlug": "default-blocks",
@@ -403,7 +403,7 @@
             "server"
           ],
           "dependencies": {
-            "@blocknote/server-util": "latest"
+            "@crispy43/blocknote-server-util": "latest"
           } as any
         },
         "title": "Rendering static documents",
@@ -831,7 +831,7 @@
           "pathFromRoot": "examples/03-ui-components",
           "slug": "ui-components"
         },
-        "readme": "This example demonstrates how to use the `DRAG_EXCLUSION_CLASSNAME` to create separate drag & drop areas that don't interfere with BlockNote's built-in block drag & drop functionality.\n\n## Features\n\n- **Drag Exclusion**: Elements with the `bn-drag-exclude` classname are treated as separate drag & drop operations\n- **Independent Drag Areas**: Create custom drag & drop functionality alongside BlockNote's editor\n- **No Interference**: Custom drag operations won't trigger BlockNote's block reordering\n- **Side-by-side Demo**: Shows the editor and custom drag area working independently\n\n## How It Works\n\nBy adding the `DRAG_EXCLUSION_CLASSNAME` (`bn-drag-exclude`) to an element, you tell BlockNote's drag & drop handlers to ignore all drag events within that element and its children. This allows you to implement your own custom drag & drop logic without conflicts.\n\nThe exclusion check works by traversing up the DOM tree from the drag event target, checking if any ancestor has the exclusion classname. If found, BlockNote's handlers return early, leaving your custom handlers in full control.\n\n## Code Highlights\n\n### Import the constant:\n\n```tsx\nimport { DRAG_EXCLUSION_CLASSNAME } from \"@blocknote/core\";\n```\n\n### Apply it to your custom drag area:\n\n```tsx\n<div className={\"drag-demo-section \" + DRAG_EXCLUSION_CLASSNAME}>\n  {/* Your custom drag & drop UI */}\n  <div draggable onDragStart={handleDragStart} onDrop={handleDrop}>\n    Custom draggable items\n  </div>\n</div>\n```\n\n## Use Cases\n\n- **Custom UI elements**: Add draggable components within or near the editor\n- **File upload areas**: Create drag-and-drop file upload zones\n- **Sortable lists**: Implement custom sortable lists alongside the editor\n- **External integrations**: Integrate with third-party drag & drop libraries\n\n**Relevant Docs:**\n\n- [Side Menu (Drag Handle)](/docs/react/components/side-menu)\n- [Editor Setup](/docs/getting-started/editor-setup)"
+        "readme": "This example demonstrates how to use the `DRAG_EXCLUSION_CLASSNAME` to create separate drag & drop areas that don't interfere with BlockNote's built-in block drag & drop functionality.\n\n## Features\n\n- **Drag Exclusion**: Elements with the `bn-drag-exclude` classname are treated as separate drag & drop operations\n- **Independent Drag Areas**: Create custom drag & drop functionality alongside BlockNote's editor\n- **No Interference**: Custom drag operations won't trigger BlockNote's block reordering\n- **Side-by-side Demo**: Shows the editor and custom drag area working independently\n\n## How It Works\n\nBy adding the `DRAG_EXCLUSION_CLASSNAME` (`bn-drag-exclude`) to an element, you tell BlockNote's drag & drop handlers to ignore all drag events within that element and its children. This allows you to implement your own custom drag & drop logic without conflicts.\n\nThe exclusion check works by traversing up the DOM tree from the drag event target, checking if any ancestor has the exclusion classname. If found, BlockNote's handlers return early, leaving your custom handlers in full control.\n\n## Code Highlights\n\n### Import the constant:\n\n```tsx\nimport { DRAG_EXCLUSION_CLASSNAME } from \"@crispy43/blocknote-core\";\n```\n\n### Apply it to your custom drag area:\n\n```tsx\n<div className={\"drag-demo-section \" + DRAG_EXCLUSION_CLASSNAME}>\n  {/* Your custom drag & drop UI */}\n  <div draggable onDragStart={handleDragStart} onDrop={handleDrop}>\n    Custom draggable items\n  </div>\n</div>\n```\n\n## Use Cases\n\n- **Custom UI elements**: Add draggable components within or near the editor\n- **File upload areas**: Create drag-and-drop file upload zones\n- **Sortable lists**: Implement custom sortable lists alongside the editor\n- **External integrations**: Integrate with third-party drag & drop libraries\n\n**Relevant Docs:**\n\n- [Side Menu (Drag Handle)](/docs/react/components/side-menu)\n- [Editor Setup](/docs/getting-started/editor-setup)"
       }
     ]
   },
@@ -955,7 +955,7 @@
             "Basic"
           ],
           "dependencies": {
-            "@blocknote/code-block": "latest"
+            "@crispy43/blocknote-code-block": "latest"
           } as any
         },
         "title": "Code Block Syntax Highlighting",
@@ -963,7 +963,7 @@
           "pathFromRoot": "examples/04-theming",
           "slug": "theming"
         },
-        "readme": "To enable code block syntax highlighting, you can extend the editor's default schema with a new `codeBlock`, which you can pass options into when creating. By passing the default options from `@blocknote/code-block`, you can enable syntax highlighting. This is excluded by default to reduce bundle size.\n\n**Relevant Docs:**\n\n- [Code Block Syntax Highlighting](/docs/features/blocks/code-blocks)\n- [Editor Setup](/docs/getting-started/editor-setup)\n- [Custom Schema](/docs/features/custom-schemas)"
+        "readme": "To enable code block syntax highlighting, you can extend the editor's default schema with a new `codeBlock`, which you can pass options into when creating. By passing the default options from `@crispy43/blocknote-code-block`, you can enable syntax highlighting. This is excluded by default to reduce bundle size.\n\n**Relevant Docs:**\n\n- [Code Block Syntax Highlighting](/docs/features/blocks/code-blocks)\n- [Editor Setup](/docs/getting-started/editor-setup)\n- [Custom Schema](/docs/features/custom-schemas)"
       },
       {
         "projectSlug": "custom-code-block",
@@ -977,7 +977,7 @@
             "Basic"
           ],
           "dependencies": {
-            "@blocknote/code-block": "latest",
+            "@crispy43/blocknote-code-block": "latest",
             "@shikijs/core": "^3.19.0",
             "@shikijs/engine-javascript": "^3.19.0",
             "@shikijs/langs-precompiled": "^3.19.0",
@@ -1094,8 +1094,8 @@
             "Interoperability"
           ],
           "dependencies": {
-            "@blocknote/xl-pdf-exporter": "latest",
-            "@blocknote/xl-multi-column": "latest",
+            "@crispy43/blocknote-xl-pdf-exporter": "latest",
+            "@crispy43/blocknote-xl-multi-column": "latest",
             "@react-pdf/renderer": "^4.3.0"
           } as any,
           "pro": true
@@ -1119,8 +1119,8 @@
             ""
           ],
           "dependencies": {
-            "@blocknote/xl-docx-exporter": "latest",
-            "@blocknote/xl-multi-column": "latest"
+            "@crispy43/blocknote-xl-docx-exporter": "latest",
+            "@crispy43/blocknote-xl-multi-column": "latest"
           } as any,
           "pro": true
         },
@@ -1143,8 +1143,8 @@
             ""
           ],
           "dependencies": {
-            "@blocknote/xl-odt-exporter": "latest",
-            "@blocknote/xl-multi-column": "latest"
+            "@crispy43/blocknote-xl-odt-exporter": "latest",
+            "@crispy43/blocknote-xl-multi-column": "latest"
           } as any,
           "pro": true
         },
@@ -1167,7 +1167,7 @@
             ""
           ],
           "dependencies": {
-            "@blocknote/xl-email-exporter": "latest",
+            "@crispy43/blocknote-xl-email-exporter": "latest",
             "@react-email/render": "^2.0.4"
           } as any,
           "pro": true
@@ -1374,7 +1374,7 @@
           "pathFromRoot": "examples/06-custom-schema",
           "slug": "custom-schema"
         },
-        "readme": "This example shows how to create custom blocks with a toggle button to show/hide their children, like with the default toggle heading and list item blocks. This is done using the use the `ToggleWrapper` component from `@blocknote/react`.\n\n**Relevant Docs:**\n\n- [Custom Blocks](/docs/features/custom-schemas/custom-blocks)\n- [Editor Setup](/docs/getting-started/editor-setup)\n- [Default Schema](/docs/features/blocks)"
+        "readme": "This example shows how to create custom blocks with a toggle button to show/hide their children, like with the default toggle heading and list item blocks. This is done using the use the `ToggleWrapper` component from `@crispy43/blocknote-react`.\n\n**Relevant Docs:**\n\n- [Custom Blocks](/docs/features/custom-schemas/custom-blocks)\n- [Editor Setup](/docs/getting-started/editor-setup)\n- [Default Schema](/docs/features/blocks)"
       },
       {
         "projectSlug": "configuring-blocks",
@@ -1717,7 +1717,7 @@
             "llm"
           ],
           "dependencies": {
-            "@blocknote/xl-ai": "latest",
+            "@crispy43/blocknote-xl-ai": "latest",
             "@mantine/core": "^8.3.11",
             "ai": "^6.0.5"
           } as any
@@ -1742,7 +1742,7 @@
             "llm"
           ],
           "dependencies": {
-            "@blocknote/xl-ai": "latest",
+            "@crispy43/blocknote-xl-ai": "latest",
             "@mantine/core": "^8.3.11",
             "ai": "^6.0.5"
           } as any
@@ -1767,7 +1767,7 @@
             "llm"
           ],
           "dependencies": {
-            "@blocknote/xl-ai": "latest",
+            "@crispy43/blocknote-xl-ai": "latest",
             "@mantine/core": "^8.3.11",
             "ai": "^6.0.5",
             "react-icons": "^5.5.0"
@@ -1793,7 +1793,7 @@
             "llm"
           ],
           "dependencies": {
-            "@blocknote/xl-ai": "latest",
+            "@crispy43/blocknote-xl-ai": "latest",
             "@mantine/core": "^8.3.11",
             "ai": "^6.0.5",
             "y-partykit": "^0.0.25",
@@ -1820,7 +1820,7 @@
             "llm"
           ],
           "dependencies": {
-            "@blocknote/xl-ai": "latest",
+            "@crispy43/blocknote-xl-ai": "latest",
             "@mantine/core": "^8.3.11",
             "ai": "^6.0.5",
             "y-partykit": "^0.0.25",
@@ -1848,7 +1848,7 @@
           ],
           "dependencies": {
             "@ai-sdk/groq": "^3.0.2",
-            "@blocknote/xl-ai": "latest",
+            "@crispy43/blocknote-xl-ai": "latest",
             "@mantine/core": "^8.3.11",
             "ai": "^6.0.5"
           } as any
@@ -1873,7 +1873,7 @@
             "llm"
           ],
           "dependencies": {
-            "@blocknote/xl-ai": "latest",
+            "@crispy43/blocknote-xl-ai": "latest",
             "@mantine/core": "^8.3.11",
             "ai": "^6.0.5"
           } as any

@@ -1,8 +1,8 @@
-import { nl } from "@blocknote/core/locales";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
-import { useCreateBlockNote } from "@blocknote/react";
+import { nl } from "@crispy43/blocknote-core/locales";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@crispy43/blocknote-react";
 // import { useTranslation } from "some-i18n-library"; // You can use any i18n library you like
 
 export default function App() {

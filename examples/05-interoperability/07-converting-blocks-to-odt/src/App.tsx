@@ -2,28 +2,28 @@ import {
   BlockNoteSchema,
   combineByGroup,
   withPageBreak,
-} from "@blocknote/core";
-import { filterSuggestionItems } from "@blocknote/core/extensions";
-import * as locales from "@blocknote/core/locales";
-import "@blocknote/core/fonts/inter.css";
-import { BlockNoteView } from "@blocknote/mantine";
-import "@blocknote/mantine/style.css";
+} from "@crispy43/blocknote-core";
+import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
+import * as locales from "@crispy43/blocknote-core/locales";
+import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import "@crispy43/blocknote-mantine/style.css";
 import {
   SuggestionMenuController,
   getDefaultReactSlashMenuItems,
   getPageBreakReactSlashMenuItems,
   useCreateBlockNote,
-} from "@blocknote/react";
+} from "@crispy43/blocknote-react";
 import {
   ODTExporter,
   odtDefaultSchemaMappings,
-} from "@blocknote/xl-odt-exporter";
+} from "@crispy43/blocknote-xl-odt-exporter";
 import {
   getMultiColumnSlashMenuItems,
   multiColumnDropCursor,
   locales as multiColumnLocales,
   withMultiColumn,
-} from "@blocknote/xl-multi-column";
+} from "@crispy43/blocknote-xl-multi-column";
 import { useMemo } from "react";
 
 import "./styles.css";

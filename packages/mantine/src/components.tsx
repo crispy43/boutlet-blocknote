@@ -1,4 +1,4 @@
-import { Components } from "@blocknote/react";
+import { Components } from "@crispy43/blocknote-react";
 import { Badge, BadgeGroup } from "./badge/Badge.js";
 import { Card, CardSection, ExpandSectionsPrompt } from "./comments/Card.js";
 import { Comment } from "./comments/Comment.js";

@@ -1,7 +1,7 @@
-import { ComponentProps } from "@blocknote/react";
+import { ComponentProps } from "@crispy43/blocknote-react";
 import { forwardRef } from "react";
 
-import { assertEmpty } from "@blocknote/core";
+import { assertEmpty } from "@crispy43/blocknote-core";
 import { cn } from "../lib/utils.js";
 
 export const SuggestionMenu = forwardRef<

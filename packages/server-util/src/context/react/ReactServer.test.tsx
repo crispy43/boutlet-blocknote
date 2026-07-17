@@ -2,8 +2,8 @@ import {
   BlockNoteSchema,
   defaultBlockSpecs,
   defaultProps,
-} from "@blocknote/core";
-import { createReactBlockSpec } from "@blocknote/react";
+} from "@crispy43/blocknote-core";
+import { createReactBlockSpec } from "@crispy43/blocknote-react";
 import { createContext, useContext } from "react";
 import { describe, expect, it } from "vitest";
 import { ServerBlockNoteEditor } from "../ServerBlockNoteEditor.js";

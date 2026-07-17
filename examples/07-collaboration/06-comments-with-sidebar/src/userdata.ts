@@ -1,4 +1,4 @@
-import type { User } from "@blocknote/core/comments";
+import type { User } from "@crispy43/blocknote-core/comments";
 
 const colors = [
   "#958DF1",
