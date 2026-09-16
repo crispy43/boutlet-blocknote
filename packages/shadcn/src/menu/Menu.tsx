@@ -1,5 +1,5 @@
-import { assertEmpty } from "@crispy43/blocknote-core";
-import { ComponentProps } from "@crispy43/blocknote-react";
+import { assertEmpty } from "@boutlet/blocknote-core";
+import { ComponentProps } from "@boutlet/blocknote-react";
 import { ChevronRight } from "lucide-react";
 import { forwardRef, useMemo } from "react";
 

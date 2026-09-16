@@ -5,7 +5,7 @@ import {
   createInternalStyleSpec,
   getStyleParseRules,
   stylePropsToAttributes,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   Mark,
   ReactMarkViewContext,

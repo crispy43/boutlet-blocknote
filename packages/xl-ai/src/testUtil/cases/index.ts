@@ -4,7 +4,7 @@ import {
   getNodeById,
   PartialBlock,
   updateBlockTr,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { AddBlocksToolCall } from "../../api/formats/base-tools/createAddBlocksTool.js";
 import { UpdateBlockToolCall } from "../../api/formats/base-tools/createUpdateBlockTool.js";
 import { DeleteBlockToolCall } from "../../api/formats/base-tools/delete.js";

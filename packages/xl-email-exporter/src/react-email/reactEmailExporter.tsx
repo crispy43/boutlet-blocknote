@@ -9,7 +9,7 @@ import {
   InlineContentSchema,
   StyleSchema,
   StyledText,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   Body,
   Head,

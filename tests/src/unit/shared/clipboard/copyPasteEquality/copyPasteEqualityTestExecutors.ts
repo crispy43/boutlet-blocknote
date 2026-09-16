@@ -4,7 +4,7 @@ import {
   InlineContentSchema,
   selectedFragmentToHTML,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { expect } from "vitest";
 
 import { initTestEditor } from "../../testUtil.js";

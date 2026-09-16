@@ -1,4 +1,4 @@
-import { CommentsExtension } from "@crispy43/blocknote-core/comments";
+import { CommentsExtension } from "@boutlet/blocknote-core/comments";
 import {
   FilePanelExtension,
   FormattingToolbarExtension,
@@ -6,7 +6,7 @@ import {
   SideMenuExtension,
   SuggestionMenu,
   TableHandlesExtension,
-} from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core/extensions";
 import { lazy, Suspense } from "react";
 
 import { FilePanelController } from "../components/FilePanel/FilePanelController.js";

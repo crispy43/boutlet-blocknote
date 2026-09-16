@@ -8,8 +8,8 @@ import {
   mapTableCell,
   StyleSchema,
   TableContent,
-} from "@crispy43/blocknote-core";
-import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core";
+import { TableHandlesExtension } from "@boutlet/blocknote-core/extensions";
 import { useCallback } from "react";
 import { IconType } from "react-icons";
 import {

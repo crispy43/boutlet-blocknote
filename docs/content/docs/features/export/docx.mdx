@@ -10,16 +10,16 @@ path: /docs/export-to-docx
 It's possible to export BlockNote documents to docx, completely client-side.
 
 <Callout type={"info"}>
-  This feature is provided by the `@crispy43/blocknote-xl-docx-exporter`. `xl-` packages
+  This feature is provided by the `@boutlet/blocknote-xl-docx-exporter`. `xl-` packages
   are fully open source, but released under a copyleft license. A commercial
   license for usage in closed source, proprietary products comes as part of the
   [Business subscription](/pricing).
 </Callout>
 
-First, install the `@crispy43/blocknote-xl-docx-exporter` and `docx` packages:
+First, install the `@boutlet/blocknote-xl-docx-exporter` and `docx` packages:
 
 ```bash
-npm install @crispy43/blocknote-xl-docx-exporter docx
+npm install @boutlet/blocknote-xl-docx-exporter docx
 ```
 
 Then, create an instance of the `DOCXExporter` class. This exposes the following methods:
@@ -28,7 +28,7 @@ Then, create an instance of the `DOCXExporter` class. This exposes the following
 import {
   DOCXExporter,
   docxDefaultSchemaMappings,
-} from "@crispy43/blocknote-xl-docx-exporter";
+} from "@boutlet/blocknote-xl-docx-exporter";
 import { Packer } from "docx";
 
 // Create the exporter
@@ -89,7 +89,7 @@ For example, use the following code in case your schema has an `extraBlock` type
 import {
   DOCXExporter,
   docxDefaultSchemaMappings,
-} from "@crispy43/blocknote-xl-docx-exporter";
+} from "@boutlet/blocknote-xl-docx-exporter";
 import { Paragraph, TextRun } from "docx";
 
 new DOCXExporter(schema, {
@@ -121,6 +121,6 @@ const defaultOptions = {
   // by default, this calls a BlockNote hosted server-side proxy to resolve files
   resolveFileUrl: corsProxyResolveFileUrl,
   // the colors to use in the Docx for things like highlighting, background colors and font colors.
-  colors: COLORS_DEFAULT, // defaults from @crispy43/blocknote-core
+  colors: COLORS_DEFAULT, // defaults from @boutlet/blocknote-core
 };
 ```

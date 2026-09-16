@@ -3,7 +3,7 @@ import {
   aiDocumentFormats,
   injectDocumentStateMessages,
   toolDefinitionsToToolSet,
-} from "@crispy43/blocknote-xl-ai/server";
+} from "@boutlet/blocknote-xl-ai/server";
 import {
   convertToModelMessages,
   createIdGenerator,

@@ -1,5 +1,5 @@
-import { assertEmpty } from "@crispy43/blocknote-core";
-import { ComponentProps, mergeRefs, useDictionary } from "@crispy43/blocknote-react";
+import { assertEmpty } from "@boutlet/blocknote-core";
+import { ComponentProps, mergeRefs, useDictionary } from "@boutlet/blocknote-react";
 import { Avatar, Group, Skeleton, Text } from "@mantine/core";
 import { useHover } from "@mantine/hooks";
 import { forwardRef } from "react";

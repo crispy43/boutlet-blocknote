@@ -693,7 +693,7 @@ This was a version bump only, there were no code changes.
 ### 🚀 Features
 
 - split out localization files for optimized bundle ([#1533](https://github.com/TypeCellOS/BlockNote/pull/1533))
-- remove shiki dep, add new @crispy43/blocknote-code-block package for slim shiki build ([#1519](https://github.com/TypeCellOS/BlockNote/pull/1519))
+- remove shiki dep, add new @boutlet/blocknote-code-block package for slim shiki build ([#1519](https://github.com/TypeCellOS/BlockNote/pull/1519))
 - Block quote ([#1563](https://github.com/TypeCellOS/BlockNote/pull/1563))
 - markdown pasting & custom paste handlers ([#1490](https://github.com/TypeCellOS/BlockNote/pull/1490))
 

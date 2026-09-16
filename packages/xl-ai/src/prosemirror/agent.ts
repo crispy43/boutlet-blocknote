@@ -1,4 +1,4 @@
-import { getPmSchema, UnreachableCaseError } from "@crispy43/blocknote-core";
+import { getPmSchema, UnreachableCaseError } from "@boutlet/blocknote-core";
 import { Slice } from "prosemirror-model";
 import { TextSelection, Transaction } from "prosemirror-state";
 import {

@@ -1,5 +1,5 @@
-import { assertEmpty, mergeCSSClasses } from "@crispy43/blocknote-core";
-import { ComponentProps, elementOverflow, mergeRefs } from "@crispy43/blocknote-react";
+import { assertEmpty, mergeCSSClasses } from "@boutlet/blocknote-core";
+import { ComponentProps, elementOverflow, mergeRefs } from "@boutlet/blocknote-react";
 import { forwardRef, useEffect, useRef } from "react";
 
 export const SuggestionMenuItem = forwardRef<

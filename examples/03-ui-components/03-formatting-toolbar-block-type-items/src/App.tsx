@@ -1,14 +1,14 @@
-import { BlockNoteSchema, defaultBlockSpecs } from "@crispy43/blocknote-core";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+import { BlockNoteSchema, defaultBlockSpecs } from "@boutlet/blocknote-core";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import {
   FormattingToolbarController,
   blockTypeSelectItems,
   useCreateBlockNote,
   BlockTypeSelectItem,
   FormattingToolbar,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 
 import { RiAlertFill } from "react-icons/ri";
 import { Alert } from "./Alert";

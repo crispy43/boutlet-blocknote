@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { applySuggestions } from "@handlewithcare/prosemirror-suggest-changes";
 import { Transaction } from "prosemirror-state";
 import { Transform } from "prosemirror-transform";

@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-core",
+  "name": "@boutlet/blocknote-core",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [

@@ -5,7 +5,7 @@ import {
   DefaultBlockSchema,
   DefaultInlineContentSchema,
   DefaultStyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { DependencyList, useMemo } from "react";
 
 /**

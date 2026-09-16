@@ -2,7 +2,7 @@ import { MultiColumnDropHandlerExtension } from "../../extensions/DropCursor/mul
 import { Column } from "../../pm-nodes/Column.js";
 import { ColumnList } from "../../pm-nodes/ColumnList.js";
 
-import { createBlockSpecFromTiptapNode } from "@crispy43/blocknote-core";
+import { createBlockSpecFromTiptapNode } from "@boutlet/blocknote-core";
 
 export const ColumnBlock = createBlockSpecFromTiptapNode(
   {

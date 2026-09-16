@@ -1,7 +1,7 @@
 import type { Project } from "../util";
 
 const template = (project: Project) => ({
-  name: "@crispy43/blocknote-example-" + project.fullSlug.replace("/", "-"),
+  name: "@boutlet/blocknote-example-" + project.fullSlug.replace("/", "-"),
   description: "AUTO-GENERATED FILE, DO NOT EDIT DIRECTLY",
   type: "module",
   private: true,
@@ -13,11 +13,11 @@ const template = (project: Project) => ({
     preview: "vite preview",
   },
   dependencies: {
-    "@crispy43/blocknote-ariakit": "latest",
-    "@crispy43/blocknote-core": "latest",
-    "@crispy43/blocknote-mantine": "latest",
-    "@crispy43/blocknote-react": "latest",
-    "@crispy43/blocknote-shadcn": "latest",
+    "@boutlet/blocknote-ariakit": "latest",
+    "@boutlet/blocknote-core": "latest",
+    "@boutlet/blocknote-mantine": "latest",
+    "@boutlet/blocknote-react": "latest",
+    "@boutlet/blocknote-shadcn": "latest",
     "@mantine/core": "^8.3.11",
     "@mantine/hooks": "^8.3.11",
     "@mantine/utils": "^6.0.22",

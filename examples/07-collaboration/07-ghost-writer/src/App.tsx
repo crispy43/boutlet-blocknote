@@ -1,7 +1,7 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
-import "@crispy43/blocknote-mantine/style.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import "@boutlet/blocknote-mantine/style.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
 
 import YPartyKitProvider from "y-partykit/provider";
 import * as Y from "yjs";

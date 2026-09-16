@@ -1,10 +1,10 @@
-import { BlockSchema, InlineContentSchema, StyleSchema } from "@crispy43/blocknote-core";
-import { FormattingToolbarExtension } from "@crispy43/blocknote-core/extensions";
+import { BlockSchema, InlineContentSchema, StyleSchema } from "@boutlet/blocknote-core";
+import { FormattingToolbarExtension } from "@boutlet/blocknote-core/extensions";
 import {
   useBlockNoteEditor,
   useComponentsContext,
   useExtension,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import { RiSparkling2Fill } from "react-icons/ri";
 import { AIExtension } from "../../AIExtension.js";
 import { useAIDictionary } from "../../hooks/useAIDictionary.js";

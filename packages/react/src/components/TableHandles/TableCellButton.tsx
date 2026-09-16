@@ -1,4 +1,4 @@
-import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
+import { TableHandlesExtension } from "@boutlet/blocknote-core/extensions";
 import { ReactNode } from "react";
 import { MdArrowDropDown } from "react-icons/md";
 

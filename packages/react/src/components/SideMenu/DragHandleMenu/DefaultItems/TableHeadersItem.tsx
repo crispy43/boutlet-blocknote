@@ -1,5 +1,5 @@
-import { DefaultBlockSchema, SpecificBlock } from "@crispy43/blocknote-core";
-import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
+import { DefaultBlockSchema, SpecificBlock } from "@boutlet/blocknote-core";
+import { SideMenuExtension } from "@boutlet/blocknote-core/extensions";
 import { ReactNode } from "react";
 
 import { useComponentsContext } from "../../../../editor/ComponentsContext.js";

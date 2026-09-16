@@ -1,4 +1,4 @@
-import { FileBlockConfig } from "@crispy43/blocknote-core";
+import { FileBlockConfig } from "@boutlet/blocknote-core";
 import { RiFile2Line } from "react-icons/ri";
 
 import { ReactCustomBlockRenderProps } from "../../../../schema/ReactBlockSpec.js";

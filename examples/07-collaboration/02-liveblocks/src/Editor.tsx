@@ -1,7 +1,7 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import { useCreateBlockNoteWithLiveblocks } from "@liveblocks/react-blocknote";
 
 import { Threads } from "./Threads";

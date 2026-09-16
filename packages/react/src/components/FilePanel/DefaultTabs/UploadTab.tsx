@@ -5,7 +5,7 @@ import {
   DefaultStyleSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { useCallback, useEffect, useState } from "react";
 
 import { useComponentsContext } from "../../../editor/ComponentsContext.js";

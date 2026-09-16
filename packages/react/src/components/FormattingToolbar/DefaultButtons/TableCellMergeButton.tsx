@@ -2,8 +2,8 @@ import {
   DefaultBlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
-import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core";
+import { TableHandlesExtension } from "@boutlet/blocknote-core/extensions";
 import { useCallback } from "react";
 import { RiMergeCellsHorizontal, RiMergeCellsVertical } from "react-icons/ri";
 

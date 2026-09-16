@@ -3,8 +3,8 @@ import {
   BlockSchemaWithBlock,
   createBlockSpec,
   InlineContent,
-} from "@crispy43/blocknote-core";
-import { ReactSlashMenuItem } from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-core";
+import { ReactSlashMenuItem } from "@boutlet/blocknote-react";
 import { RiLayout5Fill } from "react-icons/ri";
 
 function inlineContentToText(inlineContent: InlineContent<any, any>[]) {

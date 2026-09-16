@@ -2,28 +2,28 @@ import {
   BlockNoteSchema,
   combineByGroup,
   withPageBreak,
-} from "@crispy43/blocknote-core";
-import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import * as locales from "@crispy43/blocknote-core/locales";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+} from "@boutlet/blocknote-core";
+import { filterSuggestionItems } from "@boutlet/blocknote-core/extensions";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import * as locales from "@boutlet/blocknote-core/locales";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import {
   SuggestionMenuController,
   getDefaultReactSlashMenuItems,
   getPageBreakReactSlashMenuItems,
   useCreateBlockNote,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import {
   getMultiColumnSlashMenuItems,
   multiColumnDropCursor,
   locales as multiColumnLocales,
   withMultiColumn,
-} from "@crispy43/blocknote-xl-multi-column";
+} from "@boutlet/blocknote-xl-multi-column";
 import {
   PDFExporter,
   pdfDefaultSchemaMappings,
-} from "@crispy43/blocknote-xl-pdf-exporter";
+} from "@boutlet/blocknote-xl-pdf-exporter";
 import { pdf, PDFViewer } from "@react-pdf/renderer";
 import { JSX, useEffect, useMemo, useReducer, useState } from "react";
 

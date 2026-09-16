@@ -3,13 +3,13 @@ import {
   InlineContentSchema,
   mergeCSSClasses,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   BlockNoteViewRaw,
   ComponentsContext,
   useBlockNoteContext,
   usePrefersColorScheme,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import { MantineContext, MantineProvider } from "@mantine/core";
 import React, { useCallback, useContext } from "react";
 import {

@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-react",
+  "name": "@boutlet/blocknote-react",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [
@@ -58,7 +58,7 @@
     "clean": "rimraf dist && rimraf types"
   },
   "dependencies": {
-    "@crispy43/blocknote-core": "0.47.3",
+    "@boutlet/blocknote-core": "0.47.3",
     "@emoji-mart/data": "^1.2.1",
     "@floating-ui/react": "^0.27.18",
     "@floating-ui/utils": "^0.2.10",

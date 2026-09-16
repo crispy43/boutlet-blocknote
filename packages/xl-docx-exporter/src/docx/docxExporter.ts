@@ -6,7 +6,7 @@ import {
   InlineContentSchema,
   StyleSchema,
   StyledText,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   AlignmentType,
   Document,
@@ -21,7 +21,7 @@ import {
   TextRun,
 } from "docx";
 
-import { Exporter, ExporterOptions } from "@crispy43/blocknote-core";
+import { Exporter, ExporterOptions } from "@boutlet/blocknote-core";
 import { corsProxyResolveFileUrl } from "@shared/api/corsProxy.js";
 import { loadFileBuffer } from "@shared/util/fileUtil.js";
 

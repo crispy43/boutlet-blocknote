@@ -6,7 +6,7 @@
 
 /* Code below needed for ShadCN examples, check docs for more info. */
 /* TODO: we should review this (and worst case, extract to separate file) */
-@source "../node_modules/@crispy43/blocknote-shadcn/src/**/*.{ts,tsx}";
+@source "../node_modules/@boutlet/blocknote-shadcn/src/**/*.{ts,tsx}";
 
 @custom-variant dark (&:is(.dark *));
 

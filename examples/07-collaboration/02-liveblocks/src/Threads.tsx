@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { useThreads } from "@liveblocks/react/suspense";
 import {
   AnchoredThreads,

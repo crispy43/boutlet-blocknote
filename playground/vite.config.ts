@@ -21,26 +21,26 @@ export default defineConfig((conf) => ({
       conf.command === "build"
         ? undefined
         : {
-            "@crispy43/blocknote-core": resolve(__dirname, "../packages/core/src"),
-            "@crispy43/blocknote-react": resolve(__dirname, "../packages/react/src"),
-            "@crispy43/blocknote-ariakit": resolve(__dirname, "../packages/ariakit/src"),
-            "@crispy43/blocknote-mantine": resolve(__dirname, "../packages/mantine/src"),
-            "@crispy43/blocknote-shadcn": resolve(__dirname, "../packages/shadcn/src"),
-            "@crispy43/blocknote-xl-ai": resolve(__dirname, "../packages/xl-ai/src"),
-            "@crispy43/blocknote-xl-docx-exporter": resolve(
+            "@boutlet/blocknote-core": resolve(__dirname, "../packages/core/src"),
+            "@boutlet/blocknote-react": resolve(__dirname, "../packages/react/src"),
+            "@boutlet/blocknote-ariakit": resolve(__dirname, "../packages/ariakit/src"),
+            "@boutlet/blocknote-mantine": resolve(__dirname, "../packages/mantine/src"),
+            "@boutlet/blocknote-shadcn": resolve(__dirname, "../packages/shadcn/src"),
+            "@boutlet/blocknote-xl-ai": resolve(__dirname, "../packages/xl-ai/src"),
+            "@boutlet/blocknote-xl-docx-exporter": resolve(
               __dirname,
               "../packages/xl-docx-exporter/src",
             ),
-            "@crispy43/blocknote-xl-odt-exporter": resolve(
+            "@boutlet/blocknote-xl-odt-exporter": resolve(
               __dirname,
               "../packages/xl-odt-exporter/src",
             ),
-            "@crispy43/blocknote-xl-pdf-exporter": resolve(
+            "@boutlet/blocknote-xl-pdf-exporter": resolve(
               __dirname,
               "../packages/xl-pdf-exporter/src",
             ),
             "@shared": resolve(__dirname, "../shared"),
-            "@crispy43/blocknote-xl-multi-column": resolve(
+            "@boutlet/blocknote-xl-multi-column": resolve(
               __dirname,
               "../packages/xl-multi-column/src",
             ),
@@ -48,7 +48,7 @@ export default defineConfig((conf) => ({
             //   __dirname,
             //   "../../liveblocks/packages/liveblocks-react-blocknote/src/",
             // ),
-            "@crispy43/blocknote-xl-email-exporter": resolve(
+            "@boutlet/blocknote-xl-email-exporter": resolve(
               __dirname,
               "../packages/xl-email-exporter/src",
             ),

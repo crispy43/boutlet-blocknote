@@ -1,3 +1,3 @@
-### @crispy43/blocknote-core/src/editor
+### @boutlet/blocknote-core/src/editor
 
 Contains main functions to set up the editor

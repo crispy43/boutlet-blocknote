@@ -1,4 +1,4 @@
-@import "@crispy43/blocknote-react/style.css";
+@import "@boutlet/blocknote-react/style.css";
 
 .bn-shadcn svg:not([class*="size-"]) {
   width: revert;

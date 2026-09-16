@@ -1,9 +1,9 @@
-import { FileBlockConfig } from "@crispy43/blocknote-core";
+import { FileBlockConfig } from "@boutlet/blocknote-core";
 import {
   createReactBlockSpec,
   ReactCustomBlockRenderProps,
   ResizableFileBlockWrapper,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 
 import { RiFilePdfFill } from "react-icons/ri";
 

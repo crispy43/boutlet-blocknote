@@ -1,4 +1,4 @@
-import { createReactStyleSpec } from "@crispy43/blocknote-react";
+import { createReactStyleSpec } from "@boutlet/blocknote-react";
 
 // The Font style.
 export const Font = createReactStyleSpec(

@@ -1,4 +1,4 @@
-import { usePrefersColorScheme } from "@crispy43/blocknote-react";
+import { usePrefersColorScheme } from "@boutlet/blocknote-react";
 import {
   AppShell,
   MantineProvider,

@@ -6,7 +6,7 @@ import {
   InlineContentSchema,
   selectedFragmentToHTML,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 
 import { initTestEditor } from "../../testUtil.js";
 import { CopyTestCase } from "./copyTestCase.js";

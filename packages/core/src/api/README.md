@@ -1,4 +1,4 @@
-### @crispy43/blocknote-core/src/api
+### @boutlet/blocknote-core/src/api
 
 Implements the BlockNote API surface
 

@@ -5,7 +5,7 @@ import {
   fixColumnList,
   isEmptyColumn,
   removeEmptyColumns,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 
 const getEditor = setupTestEnv();
 

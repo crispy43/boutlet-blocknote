@@ -2,7 +2,7 @@ import {
   BlockNoteEditor,
   addNodeAndExtensionsToSpec,
   defaultProps,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { RiRadioButtonFill } from "react-icons/ri";
 
 export const Button = addNodeAndExtensionsToSpec(

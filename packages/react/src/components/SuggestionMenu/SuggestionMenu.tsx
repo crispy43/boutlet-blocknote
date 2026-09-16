@@ -1,4 +1,4 @@
-import { mergeCSSClasses } from "@crispy43/blocknote-core";
+import { mergeCSSClasses } from "@boutlet/blocknote-core";
 import { JSX, useMemo } from "react";
 import { useComponentsContext } from "../../editor/ComponentsContext.js";
 import { useDictionary } from "../../i18n/dictionary.js";

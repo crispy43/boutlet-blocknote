@@ -5,7 +5,7 @@ import {
   PropSchema,
   StyleSchema,
   defaultProps,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { SimpleJSONObjectSchema } from "./JSONSchema.js";
 import { mergeSchemas } from "./mergeSchema.js";
 /*

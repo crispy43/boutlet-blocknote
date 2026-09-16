@@ -1,4 +1,4 @@
-import { CommentsExtension } from "@crispy43/blocknote-core/comments";
+import { CommentsExtension } from "@boutlet/blocknote-core/comments";
 import { flip, offset, shift } from "@floating-ui/react";
 import { ComponentProps, FC, useMemo } from "react";
 

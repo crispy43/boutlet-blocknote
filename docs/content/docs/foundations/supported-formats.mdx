@@ -25,10 +25,10 @@ See the table below for a summary of the formats we support and their lossiness:
 | **BlockNote HTML (`blocksToFullHTML`)**                                   | ✅         | ✅         | ❌                   |
 | **Standard HTML (`blocksToHTMLLossy`)**                                   | ✅ (lossy) | ✅ (lossy) | ❌                   |
 | **Markdown (`blocksToMarkdownLossy`)**                                    | ✅ (lossy) | ✅ (lossy) | ❌                   |
-| **[PDF](/docs/features/export/pdf)** (`@crispy43/blocknote-xl-pdf-exporter`)       | ❌         | ✅         | ✅                   |
-| **[DOCX](/docs/features/export/docx)** (`@crispy43/blocknote-xl-docx-exporter`)    | ❌         | ✅         | ✅                   |
-| **[ODT](/docs/features/export/odt)** (`@crispy43/blocknote-xl-odt-exporter`)       | ❌         | ✅         | ✅                   |
-| **[Email](/docs/features/export/email)** (`@crispy43/blocknote-xl-email-exporter`) | ❌         | ✅         | ✅                   |
+| **[PDF](/docs/features/export/pdf)** (`@boutlet/blocknote-xl-pdf-exporter`)       | ❌         | ✅         | ✅                   |
+| **[DOCX](/docs/features/export/docx)** (`@boutlet/blocknote-xl-docx-exporter`)    | ❌         | ✅         | ✅                   |
+| **[ODT](/docs/features/export/odt)** (`@boutlet/blocknote-xl-odt-exporter`)       | ❌         | ✅         | ✅                   |
+| **[Email](/docs/features/export/email)** (`@boutlet/blocknote-xl-email-exporter`) | ❌         | ✅         | ✅                   |
 
 <Callout>
   **Tip:** It's recommended to use **BlockNote JSON (`editor.document`)** for
@@ -46,8 +46,8 @@ The best way to get the latest content is to use the `editor.onChange` callback 
 
 ```tsx twoslash
 import React from "react";
-import { useCreateBlockNote, useEditorChange } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { useCreateBlockNote, useEditorChange } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
 
 // ---cut-start---
 function storeToDB(blocks: string) {
@@ -75,9 +75,9 @@ export default function App() {
 To load content, you can use the `initialContent` prop when creating the editor. You can pass the array of `Block` objects you previously saved.
 
 ```tsx
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
-import type { Block } from "@crispy43/blocknote-core";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
+import type { Block } from "@boutlet/blocknote-core";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
 
 export default function App({
   initialContent,
@@ -102,8 +102,8 @@ To convert the document to an HTML string, you can use `editor.blocksToFullHTML(
 
 ```tsx twoslash
 import React from "react";
-import { useCreateBlockNote, useEditorChange } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { useCreateBlockNote, useEditorChange } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
 
 // ---cut-start---
 function storeToDB(html: string) {
@@ -138,8 +138,8 @@ To load HTML content, you first need to convert it to an array of `Block` object
 ```tsx twoslash
 import React from "react";
 import { useEffect } from "react";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
 
 const myHTML = "<p>This is a paragraph.</p>";
 
@@ -171,8 +171,8 @@ To convert the document to a Markdown string, you can use `editor.blocksToMarkdo
 
 ```tsx twoslash
 import React from "react";
-import { useCreateBlockNote, useEditorChange } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { useCreateBlockNote, useEditorChange } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
 
 // ---cut-start---
 function storeToDB(markdown: string) {
@@ -201,8 +201,8 @@ To load Markdown content, you first need to convert it to an array of `Block` ob
 ```tsx twoslash
 import React from "react";
 import { useEffect } from "react";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
 
 const myMarkdown = "This is a paragraph with **bold** text.";
 
@@ -227,10 +227,10 @@ export default function App() {
 BlockNote can also export to these additional formats:
 
 - DOCX
-  - Via the [`@crispy43/blocknote-xl-docx-exporter` package](/docs/features/export/docx)
+  - Via the [`@boutlet/blocknote-xl-docx-exporter` package](/docs/features/export/docx)
 - PDF
-  - Via the [`@crispy43/blocknote-xl-pdf-exporter` package](/docs/features/export/pdf)
+  - Via the [`@boutlet/blocknote-xl-pdf-exporter` package](/docs/features/export/pdf)
 - ODT
-  - Via the [`@crispy43/blocknote-xl-odt-exporter` package](/docs/features/export/odt)
+  - Via the [`@boutlet/blocknote-xl-odt-exporter` package](/docs/features/export/odt)
 - Email
-  - Via the [`@crispy43/blocknote-xl-email-exporter` package](/docs/features/export/email)
+  - Via the [`@boutlet/blocknote-xl-email-exporter` package](/docs/features/export/email)

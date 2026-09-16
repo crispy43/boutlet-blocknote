@@ -2,11 +2,11 @@ import {
   BlockNoteSchema,
   defaultBlockSpecs,
   defaultProps,
-} from "@crispy43/blocknote-core";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { createReactBlockSpec, useCreateBlockNote } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+} from "@boutlet/blocknote-core";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { createReactBlockSpec, useCreateBlockNote } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 
 import "./styles.css";
 

@@ -1,7 +1,7 @@
 import { Loader as MantineLoader } from "@mantine/core";
 
-import { assertEmpty } from "@crispy43/blocknote-core";
-import { ComponentProps } from "@crispy43/blocknote-react";
+import { assertEmpty } from "@boutlet/blocknote-core";
+import { ComponentProps } from "@boutlet/blocknote-react";
 import { forwardRef } from "react";
 
 export const SuggestionMenuLoader = forwardRef<

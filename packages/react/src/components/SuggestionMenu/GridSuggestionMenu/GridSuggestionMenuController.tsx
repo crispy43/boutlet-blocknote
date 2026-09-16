@@ -1,8 +1,8 @@
-import { BlockSchema, InlineContentSchema, StyleSchema } from "@crispy43/blocknote-core";
+import { BlockSchema, InlineContentSchema, StyleSchema } from "@boutlet/blocknote-core";
 import {
   SuggestionMenu,
   SuggestionMenuOptions,
-} from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core/extensions";
 import { autoPlacement, offset, shift, size } from "@floating-ui/react";
 import { FC, useEffect, useMemo } from "react";
 

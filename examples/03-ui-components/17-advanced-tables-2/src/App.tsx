@@ -1,8 +1,8 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
-import type { Block, DefaultBlockSchema } from "@crispy43/blocknote-core";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
+import type { Block, DefaultBlockSchema } from "@boutlet/blocknote-core";
 import { useRef } from "react";
 
 export default function App() {

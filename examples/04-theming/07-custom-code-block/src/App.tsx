@@ -1,8 +1,8 @@
-import { BlockNoteSchema, createCodeBlockSpec } from "@crispy43/blocknote-core";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
+import { BlockNoteSchema, createCodeBlockSpec } from "@boutlet/blocknote-core";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
 // Bundle created from `npx shiki-codegen --langs typescript,javascript,react --themes light-plus,dark-plus --engine javascript --precompiled ./shiki.bundle.ts`
 import { createHighlighter } from "./shiki.bundle";
 

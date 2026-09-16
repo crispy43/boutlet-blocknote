@@ -4,6 +4,6 @@
   "author": "yousefed",
   "tags": ["server"],
   "dependencies": {
-    "@crispy43/blocknote-server-util": "latest"
+    "@boutlet/blocknote-server-util": "latest"
   }
 }

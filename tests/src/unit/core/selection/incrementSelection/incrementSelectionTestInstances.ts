@@ -1,4 +1,4 @@
-import { PartialBlock } from "@crispy43/blocknote-core";
+import { PartialBlock } from "@boutlet/blocknote-core";
 import { IncrementSelectionTestCase } from "../../../shared/selection/incrementSelection/incrementSelectionTestCase.js";
 import {
   testIncrementSelectionEnd,

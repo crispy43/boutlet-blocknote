@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { useEffect, useState } from "react";
 
 // Hook which handles keyboard navigation of a grid suggestion menu. Arrow keys

@@ -8,7 +8,7 @@ import {
   InlineContentSchema,
   StyleSchema,
   StyledText,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { loadFileBuffer } from "@shared/util/fileUtil.js";
 import { getImageDimensions } from "@shared/util/imageUtil.js";
 import { BlobReader, BlobWriter, TextReader, ZipWriter } from "@zip.js/zip.js";

@@ -3,7 +3,7 @@ import {
   formatKeyboardShortcut,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { useCallback } from "react";
 import { RiIndentDecrease, RiIndentIncrease } from "react-icons/ri";
 

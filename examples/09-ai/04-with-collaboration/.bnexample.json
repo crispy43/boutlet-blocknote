@@ -4,7 +4,7 @@
   "author": "nperez0111",
   "tags": ["AI", "llm"],
   "dependencies": {
-    "@crispy43/blocknote-xl-ai": "latest",
+    "@boutlet/blocknote-xl-ai": "latest",
     "@mantine/core": "^8.3.11",
     "ai": "^6.0.5",
     "y-partykit": "^0.0.25",

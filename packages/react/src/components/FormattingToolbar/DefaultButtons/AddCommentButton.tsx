@@ -1,6 +1,6 @@
-import { FormattingToolbarExtension } from "@crispy43/blocknote-core/extensions";
+import { FormattingToolbarExtension } from "@boutlet/blocknote-core/extensions";
 // Specifically using type here to avoid pulling in the comments extensions into the main bundle
-import type { CommentsExtension } from "@crispy43/blocknote-core/comments";
+import type { CommentsExtension } from "@boutlet/blocknote-core/comments";
 import { useCallback } from "react";
 import { RiChat3Line } from "react-icons/ri";
 

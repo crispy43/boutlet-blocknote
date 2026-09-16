@@ -1,11 +1,11 @@
-import { assertEmpty } from "@crispy43/blocknote-core";
+import { assertEmpty } from "@boutlet/blocknote-core";
 import {
   ComponentProps,
   FormattingToolbar,
   FormattingToolbarController,
   getFormattingToolbarItems,
   useBlockNoteContext,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import { forwardRef } from "react";
 import { BlockNoteView } from "../BlockNoteView.js";
 

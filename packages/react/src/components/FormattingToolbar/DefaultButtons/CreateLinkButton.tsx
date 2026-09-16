@@ -7,11 +7,11 @@ import {
   formatKeyboardShortcut,
   isTableCellSelection,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   FormattingToolbarExtension,
   ShowSelectionExtension,
-} from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core/extensions";
 
 import { useComponentsContext } from "../../../editor/ComponentsContext.js";
 import { useBlockNoteEditor } from "../../../hooks/useBlockNoteEditor.js";

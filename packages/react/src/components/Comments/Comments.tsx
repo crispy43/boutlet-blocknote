@@ -1,4 +1,4 @@
-import { ThreadData } from "@crispy43/blocknote-core/comments";
+import { ThreadData } from "@boutlet/blocknote-core/comments";
 
 import { useComponentsContext } from "../../editor/ComponentsContext.js";
 import { useDictionary } from "../../i18n/dictionary.js";

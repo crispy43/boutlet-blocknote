@@ -1,4 +1,4 @@
-import { createVideoBlockConfig, videoParse } from "@crispy43/blocknote-core";
+import { createVideoBlockConfig, videoParse } from "@boutlet/blocknote-core";
 import { RiVideoFill } from "react-icons/ri";
 
 import {

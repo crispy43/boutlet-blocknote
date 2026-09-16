@@ -1,4 +1,4 @@
-import type { CodeBlockOptions } from "@crispy43/blocknote-core";
+import type { CodeBlockOptions } from "@boutlet/blocknote-core";
 import { createHighlighter } from "./shiki.bundle.js";
 
 export const codeBlockOptions = {

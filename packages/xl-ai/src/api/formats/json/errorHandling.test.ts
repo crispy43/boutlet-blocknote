@@ -1,6 +1,6 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it } from "vitest";
 
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { HttpResponse, http } from "msw";
 import { setupServer } from "msw/node";
 

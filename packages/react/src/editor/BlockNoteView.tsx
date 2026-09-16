@@ -4,7 +4,7 @@ import {
   InlineContentSchema,
   StyleSchema,
   mergeCSSClasses,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import React, {
   HTMLAttributes,
   ReactNode,

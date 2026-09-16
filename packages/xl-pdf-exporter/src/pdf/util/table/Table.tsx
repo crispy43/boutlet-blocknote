@@ -4,7 +4,7 @@ import {
   mapTableCell,
   StyleSchema,
   TableContent,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { StyleSheet, View } from "@react-pdf/renderer";
 const PIXELS_PER_POINT = 0.75;
 

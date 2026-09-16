@@ -1,4 +1,4 @@
-import { BlockSchema, InlineContentSchema, StyleSchema } from "@crispy43/blocknote-core";
+import { BlockSchema, InlineContentSchema, StyleSchema } from "@boutlet/blocknote-core";
 import { FC, useCallback, useEffect } from "react";
 
 import { useBlockNoteContext } from "../../../editor/BlockNoteContext.js";

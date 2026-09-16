@@ -1,4 +1,4 @@
-import { Block } from "@crispy43/blocknote-core";
+import { Block } from "@boutlet/blocknote-core";
 import { describe, expect, it } from "vitest";
 import { ServerBlockNoteEditor } from "./ServerBlockNoteEditor.js";
 

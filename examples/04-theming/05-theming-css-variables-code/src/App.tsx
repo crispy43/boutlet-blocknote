@@ -1,12 +1,12 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
+import "@boutlet/blocknote-core/fonts/inter.css";
 import {
   BlockNoteView,
   darkDefaultTheme,
   lightDefaultTheme,
   Theme,
-} from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
 
 // Base theme
 const lightRedTheme = {

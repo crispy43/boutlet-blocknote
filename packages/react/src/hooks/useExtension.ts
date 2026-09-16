@@ -3,7 +3,7 @@ import {
   createStore,
   Extension,
   ExtensionFactory,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { useStore } from "@tanstack/react-store";
 import { useBlockNoteEditor } from "./useBlockNoteEditor.js";
 

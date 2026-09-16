@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { expect, it } from "vitest";
 import { blockNoteSchemaToJSONSchema } from "./schemaToJSONSchema.js";
 

@@ -13,7 +13,7 @@ import {
   createExternalHTMLExporter,
   createInternalHTMLSerializer,
   docToBlocks,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   _blocksToProsemirrorNode as blocksToProsemirrorNodeUtil,
   _prosemirrorJSONToBlocks as prosemirrorJSONToBlocksUtil,
@@ -21,9 +21,9 @@ import {
   blocksToYXmlFragment as blocksToYXmlFragmentUtil,
   yDocToBlocks as yDocToBlocksUtil,
   yXmlFragmentToBlocks as yXmlFragmentToBlocksUtil,
-} from "@crispy43/blocknote-core/yjs";
+} from "@boutlet/blocknote-core/yjs";
 
-import { BlockNoteViewRaw } from "@crispy43/blocknote-react";
+import { BlockNoteViewRaw } from "@boutlet/blocknote-react";
 import { Node } from "@tiptap/pm/model";
 import * as jsdom from "jsdom";
 import * as React from "react";

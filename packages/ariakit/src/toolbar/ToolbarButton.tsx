@@ -5,8 +5,8 @@ import {
   TooltipProvider as AriakitTooltipProvider,
 } from "@ariakit/react";
 
-import { assertEmpty, isSafari, mergeCSSClasses } from "@crispy43/blocknote-core";
-import { ComponentProps } from "@crispy43/blocknote-react";
+import { assertEmpty, isSafari, mergeCSSClasses } from "@boutlet/blocknote-core";
+import { ComponentProps } from "@boutlet/blocknote-react";
 import { forwardRef } from "react";
 
 type ToolbarButtonProps = ComponentProps["Generic"]["Toolbar"]["Button"];

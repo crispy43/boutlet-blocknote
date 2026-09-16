@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-mantine",
+  "name": "@boutlet/blocknote-mantine",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [
@@ -61,8 +61,8 @@
     "clean": "rimraf dist && rimraf types"
   },
   "dependencies": {
-    "@crispy43/blocknote-core": "0.47.3",
-    "@crispy43/blocknote-react": "0.47.3",
+    "@boutlet/blocknote-core": "0.47.3",
+    "@boutlet/blocknote-react": "0.47.3",
     "react-icons": "^5.5.0"
   },
   "devDependencies": {

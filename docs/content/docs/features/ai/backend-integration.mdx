@@ -20,7 +20,7 @@ import {
   aiDocumentFormats,
   injectDocumentStateMessages,
   toolDefinitionsToToolSet,
-} from "@crispy43/blocknote-xl-ai/server";
+} from "@boutlet/blocknote-xl-ai/server";
 
 // Allow streaming responses up to 30 seconds
 export const maxDuration = 30;
@@ -64,7 +64,7 @@ The example below uses the [OpenAI Compatible](https://ai-sdk.dev/providers/open
 
 ```ts
 import { createOpenAICompatible } from "@ai-sdk/openai-compatible";
-import { ClientSideTransport } from "@crispy43/blocknote-xl-ai";
+import { ClientSideTransport } from "@boutlet/blocknote-xl-ai";
 
 const model = createOpenAICompatible({
   apiKey: 'your-api-key',
@@ -88,7 +88,7 @@ BlockNote AI provides a `fetchViaProxy` function that can be used to create a fe
 
 ```ts
 import { createGroq } from "@ai-sdk/groq";
-import { fetchViaProxy } from "@crispy43/blocknote-xl-ai";
+import { fetchViaProxy } from "@boutlet/blocknote-xl-ai";
 
 const model = createGroq({
   fetch: fetchViaProxy(

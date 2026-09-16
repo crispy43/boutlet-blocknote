@@ -1,10 +1,10 @@
-import { BlockNoteSchema, createCodeBlockSpec } from "@crispy43/blocknote-core";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
+import { BlockNoteSchema, createCodeBlockSpec } from "@boutlet/blocknote-core";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
 // This packages some of the most used languages in on-demand bundle
-import { codeBlockOptions } from "@crispy43/blocknote-code-block";
+import { codeBlockOptions } from "@boutlet/blocknote-code-block";
 
 export default function App() {
   // Creates a new editor instance.

@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-server-util",
+  "name": "@boutlet/blocknote-server-util",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [
@@ -56,8 +56,8 @@
     "test-watch": "vitest watch"
   },
   "dependencies": {
-    "@crispy43/blocknote-core": "0.47.3",
-    "@crispy43/blocknote-react": "0.47.3",
+    "@boutlet/blocknote-core": "0.47.3",
+    "@boutlet/blocknote-react": "0.47.3",
     "@tiptap/core": "^3.13.0",
     "@tiptap/pm": "^3.13.0",
     "jsdom": "^25.0.1",

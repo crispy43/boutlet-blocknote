@@ -1,3 +1,3 @@
-### @crispy43/blocknote-core/src/schema
+### @boutlet/blocknote-core/src/schema
 
 The BlockNote Schema consists of Blocks, InlineContent and Styles.

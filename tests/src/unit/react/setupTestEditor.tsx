@@ -4,8 +4,8 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
-import { BlockNoteViewRaw } from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-core";
+import { BlockNoteViewRaw } from "@boutlet/blocknote-react";
 import { flushSync } from "react-dom";
 import { createRoot, Root } from "react-dom/client";
 import { afterAll, beforeAll } from "vitest";

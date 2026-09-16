@@ -3,8 +3,8 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
-import { getDefaultEmojiPickerItems } from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core";
+import { getDefaultEmojiPickerItems } from "@boutlet/blocknote-core/extensions";
 import { DefaultReactGridSuggestionItem } from "./types.js";
 
 export async function getDefaultReactEmojiPickerItems<

@@ -4,8 +4,8 @@
   "author": "areknawo",
   "tags": [""],
   "dependencies": {
-    "@crispy43/blocknote-xl-odt-exporter": "latest",
-    "@crispy43/blocknote-xl-multi-column": "latest"
+    "@boutlet/blocknote-xl-odt-exporter": "latest",
+    "@boutlet/blocknote-xl-multi-column": "latest"
   },
   "pro": true
 }

@@ -4,8 +4,8 @@ import {
   DefaultStyleSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
-import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core";
+import { TableHandlesExtension } from "@boutlet/blocknote-core/extensions";
 
 import { useComponentsContext } from "../../../../editor/ComponentsContext.js";
 import { useBlockNoteEditor } from "../../../../hooks/useBlockNoteEditor.js";

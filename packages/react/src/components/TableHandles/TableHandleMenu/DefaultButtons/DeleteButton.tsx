@@ -1,4 +1,4 @@
-import { TableHandlesExtension } from "@crispy43/blocknote-core/extensions";
+import { TableHandlesExtension } from "@boutlet/blocknote-core/extensions";
 
 import { useComponentsContext } from "../../../../editor/ComponentsContext.js";
 import { useDictionary } from "../../../../i18n/dictionary.js";

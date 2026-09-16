@@ -1,9 +1,9 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { en } from "@crispy43/blocknote-core/locales";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { filterSuggestionItems } from "@boutlet/blocknote-core/extensions";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { en } from "@boutlet/blocknote-core/locales";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import {
   FormattingToolbar,
   FormattingToolbarController,
@@ -11,15 +11,15 @@ import {
   getFormattingToolbarItems,
   SuggestionMenuController,
   useCreateBlockNote,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import {
   AIExtension,
   AIMenuController,
   AIToolbarButton,
   getAISlashMenuItems,
-} from "@crispy43/blocknote-xl-ai";
-import { en as aiEn } from "@crispy43/blocknote-xl-ai/locales";
-import "@crispy43/blocknote-xl-ai/style.css";
+} from "@boutlet/blocknote-xl-ai";
+import { en as aiEn } from "@boutlet/blocknote-xl-ai/locales";
+import "@boutlet/blocknote-xl-ai/style.css";
 import { DefaultChatTransport, isToolOrDynamicToolUIPart } from "ai";
 import { getEnv } from "./getEnv";
 

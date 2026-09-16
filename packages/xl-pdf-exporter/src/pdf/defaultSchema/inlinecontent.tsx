@@ -1,7 +1,7 @@
 import {
   DefaultInlineContentSchema,
   InlineContentMapping,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { Link, Text } from "@react-pdf/renderer";
 
 export const pdfInlineContentMappingForDefaultSchema: InlineContentMapping<

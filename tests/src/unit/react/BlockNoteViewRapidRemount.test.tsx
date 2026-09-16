@@ -1,7 +1,7 @@
-import { BlockNoteEditor, BlockNoteSchema } from "@crispy43/blocknote-core";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
-import { createReactBlockSpec } from "@crispy43/blocknote-react";
+import { BlockNoteEditor, BlockNoteSchema } from "@boutlet/blocknote-core";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
+import { createReactBlockSpec } from "@boutlet/blocknote-react";
 import { StrictMode } from "react";
 import { flushSync } from "react-dom";
 import { createRoot } from "react-dom/client";

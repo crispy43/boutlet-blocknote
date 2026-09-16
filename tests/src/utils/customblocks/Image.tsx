@@ -2,7 +2,7 @@ import {
   BlockNoteEditor,
   addNodeAndExtensionsToSpec,
   defaultProps,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { RiImage2Fill } from "react-icons/ri";
 export const Image = addNodeAndExtensionsToSpec(
   {

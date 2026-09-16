@@ -4,7 +4,7 @@ import {
   useBlockNoteEditor,
   useExtension,
   useExtensionState,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import { autoUpdate, flip, offset, size } from "@floating-ui/react";
 import { FC, useMemo } from "react";
 

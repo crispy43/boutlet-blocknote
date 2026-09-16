@@ -1,11 +1,11 @@
-import { BlockNoteSchema, defaultInlineContentSpecs } from "@crispy43/blocknote-core";
-import "@crispy43/blocknote-core/fonts/inter.css";
+import { BlockNoteSchema, defaultInlineContentSpecs } from "@boutlet/blocknote-core";
+import "@boutlet/blocknote-core/fonts/inter.css";
 import {
   createReactInlineContentSpec,
   useCreateBlockNote,
-} from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+} from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 
 const draggableButton = createReactInlineContentSpec(
   {

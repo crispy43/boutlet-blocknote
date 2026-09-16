@@ -1,14 +1,14 @@
-import { BlockNoteSchema } from "@crispy43/blocknote-core";
-import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
-import "@crispy43/blocknote-core/style.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+import { BlockNoteSchema } from "@boutlet/blocknote-core";
+import { filterSuggestionItems } from "@boutlet/blocknote-core/extensions";
+import "@boutlet/blocknote-core/style.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import {
   BlockNoteDefaultUI,
   SuggestionMenuController,
   getDefaultReactSlashMenuItems,
   useCreateBlockNote,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 
 import { Alert, insertAlert } from "../customblocks/Alert.js";
 import { Button } from "../customblocks/Button.js";

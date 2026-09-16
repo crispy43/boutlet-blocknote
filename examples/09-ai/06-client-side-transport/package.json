@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-example-ai-client-side-transport",
+  "name": "@boutlet/blocknote-example-ai-client-side-transport",
   "description": "AUTO-GENERATED FILE, DO NOT EDIT DIRECTLY",
   "type": "module",
   "private": true,
@@ -11,18 +11,18 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@crispy43/blocknote-ariakit": "latest",
-    "@crispy43/blocknote-core": "latest",
-    "@crispy43/blocknote-mantine": "latest",
-    "@crispy43/blocknote-react": "latest",
-    "@crispy43/blocknote-shadcn": "latest",
+    "@boutlet/blocknote-ariakit": "latest",
+    "@boutlet/blocknote-core": "latest",
+    "@boutlet/blocknote-mantine": "latest",
+    "@boutlet/blocknote-react": "latest",
+    "@boutlet/blocknote-shadcn": "latest",
     "@mantine/core": "^8.3.11",
     "@mantine/hooks": "^8.3.11",
     "@mantine/utils": "^6.0.22",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "@ai-sdk/groq": "^3.0.2",
-    "@crispy43/blocknote-xl-ai": "latest",
+    "@boutlet/blocknote-xl-ai": "latest",
     "ai": "^6.0.5"
   },
   "devDependencies": {

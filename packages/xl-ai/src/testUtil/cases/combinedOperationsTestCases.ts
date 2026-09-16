@@ -1,5 +1,5 @@
-// import { BlockNoteEditor, getBlockInfo, getNodeById } from "@crispy43/blocknote-core";
-import { getBlockInfo, getNodeById } from "@crispy43/blocknote-core";
+// import { BlockNoteEditor, getBlockInfo, getNodeById } from "@boutlet/blocknote-core";
+import { getBlockInfo, getNodeById } from "@boutlet/blocknote-core";
 import { getEditorWithFormattingAndMentions } from "./editors/formattingAndMentions.js";
 import { DocumentOperationTestCase } from "./index.js";
 

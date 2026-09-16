@@ -1,21 +1,21 @@
 "use client";
 
-import { codeBlockOptions } from "@crispy43/blocknote-code-block";
+import { codeBlockOptions } from "@boutlet/blocknote-code-block";
 import {
   BlockNoteSchema,
   combineByGroup,
   createCodeBlockSpec,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   CommentsExtension,
   DefaultThreadStoreAuth,
   YjsThreadStore,
-} from "@crispy43/blocknote-core/comments";
-import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import * as locales from "@crispy43/blocknote-core/locales";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+} from "@boutlet/blocknote-core/comments";
+import { filterSuggestionItems } from "@boutlet/blocknote-core/extensions";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import * as locales from "@boutlet/blocknote-core/locales";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import {
   BlockNoteViewEditor,
   FloatingComposerController,
@@ -27,27 +27,27 @@ import {
   getDefaultReactSlashMenuItems,
   getFormattingToolbarItems,
   useCreateBlockNote,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import {
   AIExtension,
   AIMenuController,
   AIToolbarButton,
   getAISlashMenuItems,
-} from "@crispy43/blocknote-xl-ai";
-import { en as aiEnFile } from "@crispy43/blocknote-xl-ai/locales";
-import "@crispy43/blocknote-xl-ai/style.css";
+} from "@boutlet/blocknote-xl-ai";
+import { en as aiEnFile } from "@boutlet/blocknote-xl-ai/locales";
+import "@boutlet/blocknote-xl-ai/style.css";
 import {
   DOCXExporter,
   docxDefaultSchemaMappings,
-} from "@crispy43/blocknote-xl-docx-exporter";
+} from "@boutlet/blocknote-xl-docx-exporter";
 import {
   ODTExporter,
   odtDefaultSchemaMappings,
-} from "@crispy43/blocknote-xl-odt-exporter";
+} from "@boutlet/blocknote-xl-odt-exporter";
 import {
   PDFExporter,
   pdfDefaultSchemaMappings,
-} from "@crispy43/blocknote-xl-pdf-exporter";
+} from "@boutlet/blocknote-xl-pdf-exporter";
 import { pdf } from "@react-pdf/renderer";
 import { DefaultChatTransport } from "ai";
 import { useTheme } from "next-themes";

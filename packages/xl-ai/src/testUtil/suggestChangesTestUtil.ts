@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { revertSuggestions } from "@handlewithcare/prosemirror-suggest-changes";
 import { Node } from "prosemirror-model";
 import { expect } from "vitest";

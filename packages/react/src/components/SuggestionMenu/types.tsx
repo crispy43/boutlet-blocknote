@@ -1,4 +1,4 @@
-import { DefaultSuggestionItem } from "@crispy43/blocknote-core/extensions";
+import { DefaultSuggestionItem } from "@boutlet/blocknote-core/extensions";
 import { JSX } from "react";
 
 /**

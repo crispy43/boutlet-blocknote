@@ -1,4 +1,4 @@
-import { createFileBlockConfig, fileParse } from "@crispy43/blocknote-core";
+import { createFileBlockConfig, fileParse } from "@boutlet/blocknote-core";
 
 import { createReactBlockSpec } from "../../schema/ReactBlockSpec.js";
 import { FileBlockWrapper } from "./helpers/render/FileBlockWrapper.js";

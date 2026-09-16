@@ -1,4 +1,4 @@
-import { Block } from "@crispy43/blocknote-core";
+import { Block } from "@boutlet/blocknote-core";
 import { isEmptyParagraph } from "../../util/emptyBlock.js";
 import { trimArray } from "../../util/trimArray.js";
 

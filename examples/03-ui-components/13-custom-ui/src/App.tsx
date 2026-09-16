@@ -1,13 +1,13 @@
-import { filterSuggestionItems } from "@crispy43/blocknote-core/extensions";
-import "@crispy43/blocknote-core/fonts/inter.css";
+import { filterSuggestionItems } from "@boutlet/blocknote-core/extensions";
+import "@boutlet/blocknote-core/fonts/inter.css";
 import {
   BlockNoteViewRaw,
   getDefaultReactSlashMenuItems,
   SideMenuController,
   SuggestionMenuController,
   useCreateBlockNote,
-} from "@crispy43/blocknote-react";
-import "@crispy43/blocknote-react/style.css";
+} from "@boutlet/blocknote-react";
+import "@boutlet/blocknote-react/style.css";
 import { createTheme, ThemeProvider, useMediaQuery } from "@mui/material";
 import { useMemo } from "react";
 

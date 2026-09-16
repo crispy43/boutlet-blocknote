@@ -1,5 +1,5 @@
-import { CommentsExtension } from "@crispy43/blocknote-core/comments";
-import { User } from "@crispy43/blocknote-core/comments";
+import { CommentsExtension } from "@boutlet/blocknote-core/comments";
+import { User } from "@boutlet/blocknote-core/comments";
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 
 import { useExtension } from "../../hooks/useExtension.js";

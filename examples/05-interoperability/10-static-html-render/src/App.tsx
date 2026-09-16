@@ -1,6 +1,6 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
-import "@crispy43/blocknote-mantine/style.css";
-import { useCreateBlockNote, usePrefersColorScheme } from "@crispy43/blocknote-react";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import "@boutlet/blocknote-mantine/style.css";
+import { useCreateBlockNote, usePrefersColorScheme } from "@boutlet/blocknote-react";
 import { useRef, useEffect } from "react";
 
 export default function App() {

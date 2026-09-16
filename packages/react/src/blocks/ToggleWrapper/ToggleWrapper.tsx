@@ -4,7 +4,7 @@ import {
   blockHasType,
   defaultToggledState,
   UnreachableCaseError,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { ReactNode, useReducer } from "react";
 
 import { useEditorState } from "../../hooks/useEditorState.js";

@@ -1,4 +1,4 @@
-import { BlockNoteEditor, addNodeAndExtensionsToSpec } from "@crispy43/blocknote-core";
+import { BlockNoteEditor, addNodeAndExtensionsToSpec } from "@boutlet/blocknote-core";
 
 import { RiSeparator } from "react-icons/ri";
 

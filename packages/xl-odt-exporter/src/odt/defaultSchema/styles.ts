@@ -1,4 +1,4 @@
-import { DefaultStyleSchema, StyleMapping } from "@crispy43/blocknote-core";
+import { DefaultStyleSchema, StyleMapping } from "@boutlet/blocknote-core";
 export const odtStyleMappingForDefaultSchema: StyleMapping<
   DefaultStyleSchema,
   Record<string, string>

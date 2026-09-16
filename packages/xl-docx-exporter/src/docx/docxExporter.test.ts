@@ -2,7 +2,7 @@ import {
   BlockNoteSchema,
   defaultBlockSpecs,
   createPageBreakBlockSpec,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { testDocument } from "@shared/testDocument.js";
 import {
   BlobReader,
@@ -16,7 +16,7 @@ import { describe, expect, it } from "vitest";
 import xmlFormat from "xml-formatter";
 import { docxDefaultSchemaMappings } from "./defaultSchema/index.js";
 import { DOCXExporter } from "./docxExporter.js";
-import { ColumnBlock, ColumnListBlock } from "@crispy43/blocknote-xl-multi-column";
+import { ColumnBlock, ColumnListBlock } from "@boutlet/blocknote-xl-multi-column";
 import { partialBlocksToBlocksForTesting } from "@shared/formatConversionTestUtil.js";
 
 const getZIPEntryContent = (entries: Entry[], fileName: string) => {

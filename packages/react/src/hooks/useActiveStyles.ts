@@ -1,4 +1,4 @@
-import { BlockNoteEditor, Styles, StyleSchema } from "@crispy43/blocknote-core";
+import { BlockNoteEditor, Styles, StyleSchema } from "@boutlet/blocknote-core";
 
 import { useBlockNoteContext } from "../editor/BlockNoteContext.js";
 import { useEditorState } from "./useEditorState.js";

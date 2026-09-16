@@ -4,7 +4,7 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 
 import { GetSelectionTestCase } from "./getSelectionTestCase.js";
 import { initTestEditor } from "../../testUtil.js";

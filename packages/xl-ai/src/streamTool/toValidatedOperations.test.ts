@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { beforeEach, describe, expect, it } from "vitest";
 
 import { tools } from "../api/formats/json/tools/index.js";

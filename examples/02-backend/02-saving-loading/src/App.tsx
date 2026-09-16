@@ -1,7 +1,7 @@
-import { Block, BlockNoteEditor, PartialBlock } from "@crispy43/blocknote-core";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+import { Block, BlockNoteEditor, PartialBlock } from "@boutlet/blocknote-core";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import { useEffect, useMemo, useState } from "react";
 
 async function saveToStorage(jsonBlocks: Block[]) {

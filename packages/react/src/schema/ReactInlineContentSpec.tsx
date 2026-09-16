@@ -17,7 +17,7 @@ import {
   PropSchema,
   propsToAttributes,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { Node } from "@tiptap/core";
 import {
   NodeViewProps,

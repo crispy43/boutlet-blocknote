@@ -1,4 +1,4 @@
-import { createReactInlineContentSpec } from "@crispy43/blocknote-react";
+import { createReactInlineContentSpec } from "@boutlet/blocknote-react";
 
 // The Mention inline content.
 export const Mention = createReactInlineContentSpec(

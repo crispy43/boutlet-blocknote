@@ -1,4 +1,4 @@
-import { BlockNoteEditor, editorHasBlockWithType } from "@crispy43/blocknote-core";
+import { BlockNoteEditor, editorHasBlockWithType } from "@boutlet/blocknote-core";
 import { describe, expect, it } from "vitest";
 
 import { createTestEditor } from "../createTestEditor.js";

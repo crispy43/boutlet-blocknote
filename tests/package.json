@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-tests",
+  "name": "@boutlet/blocknote-tests",
   "private": true,
   "version": "0.30.0",
   "scripts": {
@@ -13,11 +13,11 @@
     "clean": "rimraf dist"
   },
   "devDependencies": {
-    "@crispy43/blocknote-ariakit": "workspace:^",
-    "@crispy43/blocknote-core": "workspace:^",
-    "@crispy43/blocknote-mantine": "workspace:^",
-    "@crispy43/blocknote-react": "workspace:^",
-    "@crispy43/blocknote-shadcn": "workspace:^",
+    "@boutlet/blocknote-ariakit": "workspace:^",
+    "@boutlet/blocknote-core": "workspace:^",
+    "@boutlet/blocknote-mantine": "workspace:^",
+    "@boutlet/blocknote-react": "workspace:^",
+    "@boutlet/blocknote-shadcn": "workspace:^",
     "@playwright/experimental-ct-react": "1.51.1",
     "@playwright/test": "1.51.1",
     "@tiptap/pm": "^3.13.0",

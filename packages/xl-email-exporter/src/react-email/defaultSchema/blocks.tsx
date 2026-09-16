@@ -4,7 +4,7 @@ import {
   DefaultBlockSchema,
   mapTableCell,
   StyledText,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   CodeBlock,
   dracula,

@@ -2,7 +2,7 @@ import {
   DefaultInlineContentSchema,
   DefaultStyleSchema,
   InlineContentMapping,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { ExternalHyperlink, ParagraphChild, TextRun } from "docx";
 import type { DOCXExporter } from "../docxExporter.js";
 

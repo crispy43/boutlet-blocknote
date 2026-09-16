@@ -2,7 +2,7 @@
 //   const newDict: any = {} as any;
 
 import type { en } from "./locales/index.js";
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 
 //   for (const key in dict) {
 //     if (typeof dict[key] === "object") {

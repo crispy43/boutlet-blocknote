@@ -1,5 +1,5 @@
-import { FileBlockConfig } from "@crispy43/blocknote-core";
-import { FilePanelExtension } from "@crispy43/blocknote-core/extensions";
+import { FileBlockConfig } from "@boutlet/blocknote-core";
+import { FilePanelExtension } from "@boutlet/blocknote-core/extensions";
 import { ReactNode, useCallback } from "react";
 import { RiFile2Line } from "react-icons/ri";
 

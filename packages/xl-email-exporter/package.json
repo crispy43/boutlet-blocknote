@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-xl-email-exporter",
+  "name": "@boutlet/blocknote-xl-email-exporter",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": false,
@@ -55,8 +55,8 @@
   },
   "dependencies": {
     "web-streams-polyfill": "^4.2.0",
-    "@crispy43/blocknote-core": "0.47.3",
-    "@crispy43/blocknote-react": "0.47.3",
+    "@boutlet/blocknote-core": "0.47.3",
+    "@boutlet/blocknote-react": "0.47.3",
     "@react-email/components": "^1.0.5",
     "@react-email/render": "^2.0.4",
     "buffer": "^6.0.3",

@@ -3,7 +3,7 @@ import {
   InlineContentSchema,
   PartialBlock,
   StyleSchema,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 
 export type ExportTestCase<
   B extends BlockSchema,

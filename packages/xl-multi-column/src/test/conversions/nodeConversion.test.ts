@@ -6,7 +6,7 @@ import {
   UniqueID,
   blockToNode,
   nodeToBlock,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import { partialBlockToBlockForTesting } from "@shared/formatConversionTestUtil.js";
 
 import { multiColumnSchemaTestCases } from "./testCases.js";

@@ -3,8 +3,8 @@ import {
   BlockSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
-import { DefaultReactSuggestionItem } from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-core";
+import { DefaultReactSuggestionItem } from "@boutlet/blocknote-react";
 import { RiSparkling2Fill } from "react-icons/ri";
 
 import { AIExtension } from "../../AIExtension.js";

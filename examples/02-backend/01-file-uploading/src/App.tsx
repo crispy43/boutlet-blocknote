@@ -1,7 +1,7 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 
 // Uploads a file to tmpfiles.org and returns the URL to the uploaded file.
 async function uploadFile(file: File) {

@@ -1,4 +1,4 @@
-import { defaultProps, type PartialBlock } from "@crispy43/blocknote-core";
+import { defaultProps, type PartialBlock } from "@boutlet/blocknote-core";
 import {
   getApplySuggestionsTr,
   rebaseTool,

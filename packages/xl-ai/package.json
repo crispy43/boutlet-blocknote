@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-xl-ai",
+  "name": "@boutlet/blocknote-xl-ai",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": [
@@ -71,9 +71,9 @@
   "dependencies": {
     "@ai-sdk/provider-utils": "^4.0.2",
     "@ai-sdk/react": "^3.0.5",
-    "@crispy43/blocknote-core": "0.47.3",
-    "@crispy43/blocknote-mantine": "0.47.3",
-    "@crispy43/blocknote-react": "0.47.3",
+    "@boutlet/blocknote-core": "0.47.3",
+    "@boutlet/blocknote-mantine": "0.47.3",
+    "@boutlet/blocknote-react": "0.47.3",
     "@floating-ui/react": "^0.27.18",
     "@handlewithcare/prosemirror-suggest-changes": "^0.1.8",
     "@tiptap/core": "^3.13.0",

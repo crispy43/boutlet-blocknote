@@ -7,8 +7,8 @@ import {
   defaultBlockSpecs,
   defaultInlineContentSpecs,
   defaultStyleSpecs,
-} from "@crispy43/blocknote-core";
-import { ColumnBlock, ColumnListBlock } from "@crispy43/blocknote-xl-multi-column";
+} from "@boutlet/blocknote-core";
+import { ColumnBlock, ColumnListBlock } from "@boutlet/blocknote-xl-multi-column";
 import { Text } from "@react-pdf/renderer";
 import { testDocument } from "@shared/testDocument.js";
 import reactElementToJSXString from "react-element-to-jsx-string";

@@ -8,10 +8,10 @@ imageTitle: Getting Started with BlockNote AI
 
 This guide walks you through the steps to add AI functionality to your BlockNote rich text editor.
 
-First, install the `@crispy43/blocknote-xl-ai` package:
+First, install the `@boutlet/blocknote-xl-ai` package:
 
 ```bash
-npm install @crispy43/blocknote-xl-ai
+npm install @boutlet/blocknote-xl-ai
 ```
 
 BlockNote AI uses the the [AI SDK](https://ai-sdk.dev/docs/foundations/overview) to standardize integrating artificial intelligence (AI) models across [supported providers](https://ai-sdk.dev/docs/foundations/providers-and-models).
@@ -21,12 +21,12 @@ BlockNote AI uses the the [AI SDK](https://ai-sdk.dev/docs/foundations/overview)
 Let's create an editor with the AI Extension enabled:
 
 ```ts
-import { createBlockNoteEditor } from "@crispy43/blocknote-core";
-import { BlockNoteAIExtension } from "@crispy43/blocknote-xl-ai";
-import { en } from "@crispy43/blocknote-core/locales";
-import { en as aiEn } from "@crispy43/blocknote-xl-ai/locales";
-import { AIExtension } from "@crispy43/blocknote-xl-ai";
-import "@crispy43/blocknote-xl-ai/style.css"; // add the AI stylesheet
+import { createBlockNoteEditor } from "@boutlet/blocknote-core";
+import { BlockNoteAIExtension } from "@boutlet/blocknote-xl-ai";
+import { en } from "@boutlet/blocknote-core/locales";
+import { en as aiEn } from "@boutlet/blocknote-xl-ai/locales";
+import { AIExtension } from "@boutlet/blocknote-xl-ai";
+import "@boutlet/blocknote-xl-ai/style.css"; // add the AI stylesheet
 
 const editor = createBlockNoteEditor({
   dictionary: {
@@ -89,7 +89,7 @@ import {
   aiDocumentFormats,
   injectDocumentStateMessages,
   toolDefinitionsToToolSet,
-} from "@crispy43/blocknote-xl-ai/server";
+} from "@boutlet/blocknote-xl-ai/server";
 
 // Allow streaming responses up to 30 seconds
 export const maxDuration = 30;

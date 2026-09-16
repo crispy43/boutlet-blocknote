@@ -16,7 +16,7 @@ import {
   TableCell,
   TableContent,
   UniqueID,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 
 function textShorthandToStyledText(
   content: string | StyledText<any>[] = "",

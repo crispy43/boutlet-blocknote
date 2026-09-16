@@ -5,7 +5,7 @@ description: Utilities for converting between BlockNote blocks and YJS collabora
 
 # YJS Utilities
 
-The `@crispy43/blocknote-core/yjs` export provides utilities for converting between BlockNote blocks and YJS collaborative documents. These utilities are useful when you need to work with YJS documents outside of the standard collaboration setup, such as importing existing content or working with YJS documents programmatically.
+The `@boutlet/blocknote-core/yjs` export provides utilities for converting between BlockNote blocks and YJS collaborative documents. These utilities are useful when you need to work with YJS documents outside of the standard collaboration setup, such as importing existing content or working with YJS documents programmatically.
 
 <Callout type="warning">
   **Important:** This package is for advanced use cases where you need to
@@ -22,7 +22,7 @@ import {
   blocksToYXmlFragment,
   yDocToBlocks,
   yXmlFragmentToBlocks,
-} from "@crispy43/blocknote-core/yjs";
+} from "@boutlet/blocknote-core/yjs";
 ```
 
 ## Overview
@@ -72,8 +72,8 @@ function blocksToYDoc<
 **Example:**
 
 ```typescript
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { blocksToYDoc } from "@crispy43/blocknote-core/yjs";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { blocksToYDoc } from "@boutlet/blocknote-core/yjs";
 import * as Y from "yjs";
 
 const editor = BlockNoteEditor.create();
@@ -124,8 +124,8 @@ function blocksToYXmlFragment<
 **Example:**
 
 ```typescript
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { blocksToYXmlFragment } from "@crispy43/blocknote-core/yjs";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { blocksToYXmlFragment } from "@boutlet/blocknote-core/yjs";
 import * as Y from "yjs";
 
 const editor = BlockNoteEditor.create();
@@ -172,8 +172,8 @@ function yDocToBlocks<
 **Example:**
 
 ```typescript
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { yDocToBlocks } from "@crispy43/blocknote-core/yjs";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { yDocToBlocks } from "@boutlet/blocknote-core/yjs";
 import * as Y from "yjs";
 
 const editor = BlockNoteEditor.create();
@@ -212,8 +212,8 @@ function yXmlFragmentToBlocks<
 **Example:**
 
 ```typescript
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { yXmlFragmentToBlocks } from "@crispy43/blocknote-core/yjs";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { yXmlFragmentToBlocks } from "@boutlet/blocknote-core/yjs";
 import * as Y from "yjs";
 
 const editor = BlockNoteEditor.create();
@@ -231,8 +231,8 @@ const blocks = yXmlFragmentToBlocks(editor, fragment);
 All conversion functions support round-trip conversion, meaning you can convert blocks → YJS → blocks and get back the same content:
 
 ```typescript
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { blocksToYDoc, yDocToBlocks } from "@crispy43/blocknote-core/yjs";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { blocksToYDoc, yDocToBlocks } from "@boutlet/blocknote-core/yjs";
 
 const editor = BlockNoteEditor.create();
 

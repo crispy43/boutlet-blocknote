@@ -11,8 +11,8 @@ import {
   useContext,
 } from "react";
 
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
-import { User } from "@crispy43/blocknote-core/comments";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
+import { User } from "@boutlet/blocknote-core/comments";
 import { DefaultReactGridSuggestionItem } from "../components/SuggestionMenu/GridSuggestionMenu/types.js";
 import { DefaultReactSuggestionItem } from "../components/SuggestionMenu/types.js";
 

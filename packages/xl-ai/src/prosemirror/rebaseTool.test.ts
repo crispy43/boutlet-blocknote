@@ -1,4 +1,4 @@
-import { BlockNoteEditor, getBlockInfo, getNodeById } from "@crispy43/blocknote-core";
+import { BlockNoteEditor, getBlockInfo, getNodeById } from "@boutlet/blocknote-core";
 import { expect, it } from "vitest";
 import { getApplySuggestionsTr, rebaseTool } from "./rebaseTool.js";
 

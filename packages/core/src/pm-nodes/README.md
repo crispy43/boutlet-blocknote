@@ -1,4 +1,4 @@
-### @crispy43/blocknote-core/src/pm-nodes
+### @boutlet/blocknote-core/src/pm-nodes
 
 Defines the prosemirror nodes and base node structure. See below:
 

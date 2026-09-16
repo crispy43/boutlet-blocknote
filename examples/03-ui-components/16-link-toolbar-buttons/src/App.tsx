@@ -1,6 +1,6 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-mantine/style.css";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-mantine/style.css";
 import {
   DeleteLinkButton,
   EditLinkButton,
@@ -8,7 +8,7 @@ import {
   LinkToolbarController,
   OpenLinkButton,
   useCreateBlockNote,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 
 import { AlertButton } from "./AlertButton";
 

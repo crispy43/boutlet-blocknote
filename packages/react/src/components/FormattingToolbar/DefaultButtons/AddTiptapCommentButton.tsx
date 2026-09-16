@@ -1,4 +1,4 @@
-import { BlockSchema, InlineContentSchema, StyleSchema } from "@crispy43/blocknote-core";
+import { BlockSchema, InlineContentSchema, StyleSchema } from "@boutlet/blocknote-core";
 import { useCallback } from "react";
 import { RiChat3Line } from "react-icons/ri";
 

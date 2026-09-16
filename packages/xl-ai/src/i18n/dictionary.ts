@@ -1,4 +1,4 @@
-import type { BlockNoteEditor } from "@crispy43/blocknote-core";
+import type { BlockNoteEditor } from "@boutlet/blocknote-core";
 import type { en } from "./locales";
 
 export function getAIDictionary(editor: BlockNoteEditor<any, any, any>) {

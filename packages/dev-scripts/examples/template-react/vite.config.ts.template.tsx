@@ -29,11 +29,11 @@ export default defineConfig((conf) => ({
         : ({
             // Comment out the lines below to load a built version of blocknote
             // or, keep as is to load live from sources with live reload working
-            "@crispy43/blocknote-core": path.resolve(
+            "@boutlet/blocknote-core": path.resolve(
               __dirname,
               "../../packages/core/src/"
             ),
-            "@crispy43/blocknote-react": path.resolve(
+            "@boutlet/blocknote-react": path.resolve(
               __dirname,
               "../../packages/react/src/"
             ),

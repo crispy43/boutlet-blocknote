@@ -1,10 +1,10 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import {
   useBlockNoteEditor,
   useComponentsContext,
   useExtension,
   useExtensionState,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { RiSparkling2Fill } from "react-icons/ri";
 import { AIExtension } from "../../AIExtension.js";

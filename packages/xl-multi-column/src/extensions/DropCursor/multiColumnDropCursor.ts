@@ -1,4 +1,4 @@
-import { type DropCursorHooks, getNearestBlockPos } from "@crispy43/blocknote-core";
+import { type DropCursorHooks, getNearestBlockPos } from "@boutlet/blocknote-core";
 import type { EditorState } from "prosemirror-state";
 import type { EditorView } from "prosemirror-view";
 

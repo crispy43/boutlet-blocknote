@@ -1,5 +1,5 @@
-import { defaultProps } from "@crispy43/blocknote-core";
-import { createReactBlockSpec } from "@crispy43/blocknote-react";
+import { defaultProps } from "@boutlet/blocknote-core";
+import { createReactBlockSpec } from "@boutlet/blocknote-react";
 import { Menu } from "@mantine/core";
 import { MdCancel, MdCheckCircle, MdError, MdInfo } from "react-icons/md";
 

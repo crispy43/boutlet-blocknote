@@ -73,43 +73,43 @@ importers:
       '@base-ui/react':
         specifier: ^1.1.0
         version: 1.1.0(@types/react@19.2.8)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: workspace:*
         version: link:../packages/ariakit
-      '@crispy43/blocknote-code-block':
+      '@boutlet/blocknote-code-block':
         specifier: workspace:*
         version: link:../packages/code-block
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: workspace:*
         version: link:../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: workspace:*
         version: link:../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: workspace:*
         version: link:../packages/react
-      '@crispy43/blocknote-server-util':
+      '@boutlet/blocknote-server-util':
         specifier: workspace:*
         version: link:../packages/server-util
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: workspace:*
         version: link:../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: workspace:*
         version: link:../packages/xl-ai
-      '@crispy43/blocknote-xl-docx-exporter':
+      '@boutlet/blocknote-xl-docx-exporter':
         specifier: workspace:*
         version: link:../packages/xl-docx-exporter
-      '@crispy43/blocknote-xl-email-exporter':
+      '@boutlet/blocknote-xl-email-exporter':
         specifier: workspace:*
         version: link:../packages/xl-email-exporter
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: workspace:*
         version: link:../packages/xl-multi-column
-      '@crispy43/blocknote-xl-odt-exporter':
+      '@boutlet/blocknote-xl-odt-exporter':
         specifier: workspace:*
         version: link:../packages/xl-odt-exporter
-      '@crispy43/blocknote-xl-pdf-exporter':
+      '@boutlet/blocknote-xl-pdf-exporter':
         specifier: workspace:*
         version: link:../packages/xl-pdf-exporter
       '@fumadocs/base-ui':
@@ -365,19 +365,19 @@ importers:
 
   examples/01-basic/01-minimal:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -411,19 +411,19 @@ importers:
 
   examples/01-basic/02-block-objects:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -457,22 +457,22 @@ importers:
 
   examples/01-basic/03-multi-column:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: latest
         version: link:../../../packages/xl-multi-column
       '@mantine/core':
@@ -506,19 +506,19 @@ importers:
 
   examples/01-basic/04-default-blocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -552,19 +552,19 @@ importers:
 
   examples/01-basic/05-removing-default-blocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -598,19 +598,19 @@ importers:
 
   examples/01-basic/06-block-manipulation:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -644,19 +644,19 @@ importers:
 
   examples/01-basic/07-selection-blocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -690,19 +690,19 @@ importers:
 
   examples/01-basic/08-ariakit:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -736,19 +736,19 @@ importers:
 
   examples/01-basic/09-shadcn:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -791,19 +791,19 @@ importers:
 
   examples/01-basic/10-localization:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -837,19 +837,19 @@ importers:
 
   examples/01-basic/11-custom-placeholder:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -883,19 +883,19 @@ importers:
 
   examples/01-basic/12-multi-editor:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -929,19 +929,19 @@ importers:
 
   examples/01-basic/13-custom-paste-handler:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -975,19 +975,19 @@ importers:
 
   examples/01-basic/14-editor-scrollable:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1021,19 +1021,19 @@ importers:
 
   examples/01-basic/14-shadowdom:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1067,19 +1067,19 @@ importers:
 
   examples/01-basic/testing:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1113,19 +1113,19 @@ importers:
 
   examples/02-backend/01-file-uploading:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1159,19 +1159,19 @@ importers:
 
   examples/02-backend/02-saving-loading:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1211,19 +1211,19 @@ importers:
       '@aws-sdk/s3-request-presigner':
         specifier: ^3.609.0
         version: 3.911.0
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1257,22 +1257,22 @@ importers:
 
   examples/02-backend/04-rendering-static-documents:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-server-util':
+      '@boutlet/blocknote-server-util':
         specifier: latest
         version: link:../../../packages/server-util
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1306,19 +1306,19 @@ importers:
 
   examples/03-ui-components/01-ui-elements-remove:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1352,19 +1352,19 @@ importers:
 
   examples/03-ui-components/02-formatting-toolbar-buttons:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1398,19 +1398,19 @@ importers:
 
   examples/03-ui-components/03-formatting-toolbar-block-type-items:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1447,19 +1447,19 @@ importers:
 
   examples/03-ui-components/04-side-menu-buttons:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1496,19 +1496,19 @@ importers:
 
   examples/03-ui-components/05-side-menu-drag-handle-items:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1545,19 +1545,19 @@ importers:
 
   examples/03-ui-components/06-suggestion-menus-slash-menu-items:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1594,19 +1594,19 @@ importers:
 
   examples/03-ui-components/07-suggestion-menus-slash-menu-component:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1640,19 +1640,19 @@ importers:
 
   examples/03-ui-components/08-suggestion-menus-emoji-picker-columns:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1686,19 +1686,19 @@ importers:
 
   examples/03-ui-components/09-suggestion-menus-emoji-picker-component:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1732,19 +1732,19 @@ importers:
 
   examples/03-ui-components/10-suggestion-menus-grid-mentions:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1778,19 +1778,19 @@ importers:
 
   examples/03-ui-components/11-uppy-file-panel:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1860,19 +1860,19 @@ importers:
 
   examples/03-ui-components/12-static-formatting-toolbar:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1906,19 +1906,19 @@ importers:
 
   examples/03-ui-components/13-custom-ui:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -1958,19 +1958,19 @@ importers:
 
   examples/03-ui-components/14-experimental-mobile-formatting-toolbar:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2004,19 +2004,19 @@ importers:
 
   examples/03-ui-components/15-advanced-tables:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2050,19 +2050,19 @@ importers:
 
   examples/03-ui-components/16-link-toolbar-buttons:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2096,19 +2096,19 @@ importers:
 
   examples/03-ui-components/17-advanced-tables-2:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2142,19 +2142,19 @@ importers:
 
   examples/03-ui-components/18-drag-n-drop:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2188,19 +2188,19 @@ importers:
 
   examples/04-theming/01-theming-dom-attributes:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2234,19 +2234,19 @@ importers:
 
   examples/04-theming/02-changing-font:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2280,19 +2280,19 @@ importers:
 
   examples/04-theming/03-theming-css:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2326,19 +2326,19 @@ importers:
 
   examples/04-theming/04-theming-css-variables:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2372,19 +2372,19 @@ importers:
 
   examples/04-theming/05-theming-css-variables-code:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2418,22 +2418,22 @@ importers:
 
   examples/04-theming/06-code-block:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-code-block':
+      '@boutlet/blocknote-code-block':
         specifier: latest
         version: link:../../../packages/code-block
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2467,22 +2467,22 @@ importers:
 
   examples/04-theming/07-custom-code-block:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-code-block':
+      '@boutlet/blocknote-code-block':
         specifier: latest
         version: link:../../../packages/code-block
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2531,19 +2531,19 @@ importers:
 
   examples/05-interoperability/01-converting-blocks-to-html:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2577,19 +2577,19 @@ importers:
 
   examples/05-interoperability/02-converting-blocks-from-html:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2623,19 +2623,19 @@ importers:
 
   examples/05-interoperability/03-converting-blocks-to-md:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2669,19 +2669,19 @@ importers:
 
   examples/05-interoperability/04-converting-blocks-from-md:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2715,25 +2715,25 @@ importers:
 
   examples/05-interoperability/05-converting-blocks-to-pdf:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: latest
         version: link:../../../packages/xl-multi-column
-      '@crispy43/blocknote-xl-pdf-exporter':
+      '@boutlet/blocknote-xl-pdf-exporter':
         specifier: latest
         version: link:../../../packages/xl-pdf-exporter
       '@mantine/core':
@@ -2770,25 +2770,25 @@ importers:
 
   examples/05-interoperability/06-converting-blocks-to-docx:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-docx-exporter':
+      '@boutlet/blocknote-xl-docx-exporter':
         specifier: latest
         version: link:../../../packages/xl-docx-exporter
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: latest
         version: link:../../../packages/xl-multi-column
       '@mantine/core':
@@ -2822,25 +2822,25 @@ importers:
 
   examples/05-interoperability/07-converting-blocks-to-odt:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: latest
         version: link:../../../packages/xl-multi-column
-      '@crispy43/blocknote-xl-odt-exporter':
+      '@boutlet/blocknote-xl-odt-exporter':
         specifier: latest
         version: link:../../../packages/xl-odt-exporter
       '@mantine/core':
@@ -2874,22 +2874,22 @@ importers:
 
   examples/05-interoperability/08-converting-blocks-to-react-email:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-email-exporter':
+      '@boutlet/blocknote-xl-email-exporter':
         specifier: latest
         version: link:../../../packages/xl-email-exporter
       '@mantine/core':
@@ -2926,19 +2926,19 @@ importers:
 
   examples/05-interoperability/09-blocks-to-html-static-render:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -2972,19 +2972,19 @@ importers:
 
   examples/05-interoperability/10-static-html-render:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3018,19 +3018,19 @@ importers:
 
   examples/06-custom-schema/01-alert-block:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3067,19 +3067,19 @@ importers:
 
   examples/06-custom-schema/02-suggestion-menus-mentions:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3113,19 +3113,19 @@ importers:
 
   examples/06-custom-schema/03-font-style:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3162,19 +3162,19 @@ importers:
 
   examples/06-custom-schema/04-pdf-file-block:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3211,19 +3211,19 @@ importers:
 
   examples/06-custom-schema/05-alert-block-full-ux:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3260,19 +3260,19 @@ importers:
 
   examples/06-custom-schema/06-toggleable-blocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3306,19 +3306,19 @@ importers:
 
   examples/06-custom-schema/07-configuring-blocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3352,19 +3352,19 @@ importers:
 
   examples/06-custom-schema/draggable-inline-content:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3398,19 +3398,19 @@ importers:
 
   examples/06-custom-schema/react-custom-blocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3444,19 +3444,19 @@ importers:
 
   examples/06-custom-schema/react-custom-inline-content:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3490,19 +3490,19 @@ importers:
 
   examples/06-custom-schema/react-custom-styles:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3536,19 +3536,19 @@ importers:
 
   examples/07-collaboration/01-partykit:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3588,19 +3588,19 @@ importers:
 
   examples/07-collaboration/02-liveblocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@liveblocks/client':
@@ -3652,19 +3652,19 @@ importers:
 
   examples/07-collaboration/03-y-sweet:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3701,19 +3701,19 @@ importers:
 
   examples/07-collaboration/04-electric-sql:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3747,19 +3747,19 @@ importers:
 
   examples/07-collaboration/05-comments:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3796,19 +3796,19 @@ importers:
 
   examples/07-collaboration/06-comments-with-sidebar:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3848,19 +3848,19 @@ importers:
 
   examples/07-collaboration/07-ghost-writer:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3900,19 +3900,19 @@ importers:
 
   examples/07-collaboration/08-forking:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -3952,19 +3952,19 @@ importers:
 
   examples/08-extensions/01-tiptap-arrow-conversion:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -4001,22 +4001,22 @@ importers:
 
   examples/09-ai/01-minimal:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: latest
         version: link:../../../packages/xl-ai
       '@mantine/core':
@@ -4053,22 +4053,22 @@ importers:
 
   examples/09-ai/02-playground:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: latest
         version: link:../../../packages/xl-ai
       '@mantine/core':
@@ -4105,22 +4105,22 @@ importers:
 
   examples/09-ai/03-custom-ai-menu-items:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: latest
         version: link:../../../packages/xl-ai
       '@mantine/core':
@@ -4160,22 +4160,22 @@ importers:
 
   examples/09-ai/04-with-collaboration:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: latest
         version: link:../../../packages/xl-ai
       '@mantine/core':
@@ -4218,22 +4218,22 @@ importers:
 
   examples/09-ai/05-manual-execution:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: latest
         version: link:../../../packages/xl-ai
       '@mantine/core':
@@ -4279,22 +4279,22 @@ importers:
       '@ai-sdk/groq':
         specifier: ^3.0.2
         version: 3.0.2(zod@4.3.5)
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: latest
         version: link:../../../packages/xl-ai
       '@mantine/core':
@@ -4331,22 +4331,22 @@ importers:
 
   examples/09-ai/07-server-persistence:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: latest
         version: link:../../../packages/xl-ai
       '@mantine/core':
@@ -4383,19 +4383,19 @@ importers:
 
   examples/vanilla-js/react-vanilla-custom-blocks:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -4429,19 +4429,19 @@ importers:
 
   examples/vanilla-js/react-vanilla-custom-inline-content:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -4475,19 +4475,19 @@ importers:
 
   examples/vanilla-js/react-vanilla-custom-styles:
     dependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: latest
         version: link:../../../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: latest
         version: link:../../../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: latest
         version: link:../../../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: latest
         version: link:../../../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: latest
         version: link:../../../packages/shadcn
       '@mantine/core':
@@ -4524,10 +4524,10 @@ importers:
       '@ariakit/react':
         specifier: ^0.4.19
         version: 0.4.19(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
     devDependencies:
@@ -4570,7 +4570,7 @@ importers:
 
   packages/code-block:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
       '@shikijs/core':
@@ -4801,10 +4801,10 @@ importers:
 
   packages/mantine:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
       '@mantine/core':
@@ -4859,7 +4859,7 @@ importers:
 
   packages/react:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
       '@emoji-mart/data':
@@ -4956,10 +4956,10 @@ importers:
 
   packages/server-util:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
       '@tiptap/core':
@@ -5017,10 +5017,10 @@ importers:
 
   packages/shadcn:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
       '@radix-ui/react-avatar':
@@ -5123,13 +5123,13 @@ importers:
       '@ai-sdk/react':
         specifier: ^3.0.5
         version: 3.0.5(react@19.2.3)(zod@4.3.5)
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: 0.47.3
         version: link:../mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
       '@floating-ui/react':
@@ -5298,7 +5298,7 @@ importers:
       '@ai-sdk/openai-compatible':
         specifier: ^2.0.2
         version: 2.0.2(zod@4.3.5)
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: 0.47.3
         version: link:../xl-ai
       '@hono/node-server':
@@ -5344,10 +5344,10 @@ importers:
 
   packages/xl-docx-exporter:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: 0.47.3
         version: link:../xl-multi-column
       buffer:
@@ -5399,10 +5399,10 @@ importers:
 
   packages/xl-email-exporter:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
       '@react-email/components':
@@ -5457,10 +5457,10 @@ importers:
 
   packages/xl-multi-column:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
       '@tiptap/core':
@@ -5524,10 +5524,10 @@ importers:
 
   packages/xl-odt-exporter:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: 0.47.3
         version: link:../xl-multi-column
       '@zip.js/zip.js':
@@ -5579,13 +5579,13 @@ importers:
 
   packages/xl-pdf-exporter:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: 0.47.3
         version: link:../core
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: 0.47.3
         version: link:../react
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: 0.47.3
         version: link:../xl-multi-column
       '@react-pdf/renderer':
@@ -5658,43 +5658,43 @@ importers:
       '@aws-sdk/s3-request-presigner':
         specifier: ^3.911.0
         version: 3.911.0
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: workspace:^
         version: link:../packages/ariakit
-      '@crispy43/blocknote-code-block':
+      '@boutlet/blocknote-code-block':
         specifier: workspace:^
         version: link:../packages/code-block
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: workspace:^
         version: link:../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: workspace:^
         version: link:../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: workspace:^
         version: link:../packages/react
-      '@crispy43/blocknote-server-util':
+      '@boutlet/blocknote-server-util':
         specifier: workspace:^
         version: link:../packages/server-util
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: workspace:^
         version: link:../packages/shadcn
-      '@crispy43/blocknote-xl-ai':
+      '@boutlet/blocknote-xl-ai':
         specifier: workspace:^
         version: link:../packages/xl-ai
-      '@crispy43/blocknote-xl-docx-exporter':
+      '@boutlet/blocknote-xl-docx-exporter':
         specifier: workspace:^
         version: link:../packages/xl-docx-exporter
-      '@crispy43/blocknote-xl-email-exporter':
+      '@boutlet/blocknote-xl-email-exporter':
         specifier: workspace:^
         version: link:../packages/xl-email-exporter
-      '@crispy43/blocknote-xl-multi-column':
+      '@boutlet/blocknote-xl-multi-column':
         specifier: workspace:^
         version: link:../packages/xl-multi-column
-      '@crispy43/blocknote-xl-odt-exporter':
+      '@boutlet/blocknote-xl-odt-exporter':
         specifier: workspace:^
         version: link:../packages/xl-odt-exporter
-      '@crispy43/blocknote-xl-pdf-exporter':
+      '@boutlet/blocknote-xl-pdf-exporter':
         specifier: workspace:^
         version: link:../packages/xl-pdf-exporter
       '@liveblocks/core':
@@ -5830,7 +5830,7 @@ importers:
 
   shared:
     dependencies:
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: workspace:^
         version: link:../packages/core
       image-meta:
@@ -5846,19 +5846,19 @@ importers:
 
   tests:
     devDependencies:
-      '@crispy43/blocknote-ariakit':
+      '@boutlet/blocknote-ariakit':
         specifier: workspace:^
         version: link:../packages/ariakit
-      '@crispy43/blocknote-core':
+      '@boutlet/blocknote-core':
         specifier: workspace:^
         version: link:../packages/core
-      '@crispy43/blocknote-mantine':
+      '@boutlet/blocknote-mantine':
         specifier: workspace:^
         version: link:../packages/mantine
-      '@crispy43/blocknote-react':
+      '@boutlet/blocknote-react':
         specifier: workspace:^
         version: link:../packages/react
-      '@crispy43/blocknote-shadcn':
+      '@boutlet/blocknote-shadcn':
         specifier: workspace:^
         version: link:../packages/shadcn
       '@playwright/experimental-ct-react':

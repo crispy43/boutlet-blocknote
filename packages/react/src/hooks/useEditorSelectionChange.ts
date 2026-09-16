@@ -1,4 +1,4 @@
-import type { BlockNoteEditor } from "@crispy43/blocknote-core";
+import type { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { useEffect } from "react";
 import { useBlockNoteContext } from "../editor/BlockNoteContext.js";
 

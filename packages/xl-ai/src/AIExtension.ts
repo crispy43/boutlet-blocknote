@@ -5,11 +5,11 @@ import {
   ExtensionOptions,
   getNodeById,
   UnreachableCaseError,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 import {
   ForkYDocExtension,
   ShowSelectionExtension,
-} from "@crispy43/blocknote-core/extensions";
+} from "@boutlet/blocknote-core/extensions";
 import {
   applySuggestions,
   revertSuggestions,

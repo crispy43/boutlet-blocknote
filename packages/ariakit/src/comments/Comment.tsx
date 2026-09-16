@@ -1,11 +1,11 @@
 import { Group as AriakitGroup } from "@ariakit/react";
 
-import { assertEmpty } from "@crispy43/blocknote-core";
+import { assertEmpty } from "@boutlet/blocknote-core";
 import {
   ComponentProps,
   useDictionary,
   useFocusWithin,
-} from "@crispy43/blocknote-react";
+} from "@boutlet/blocknote-react";
 import { forwardRef, useState } from "react";
 
 const AuthorInfo = forwardRef<

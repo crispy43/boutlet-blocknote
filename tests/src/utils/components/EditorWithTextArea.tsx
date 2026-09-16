@@ -1,4 +1,4 @@
-import "@crispy43/blocknote-core/style.css";
+import "@boutlet/blocknote-core/style.css";
 import Editor from "./Editor.js";
 import styles from "./TextArea.module.css";
 

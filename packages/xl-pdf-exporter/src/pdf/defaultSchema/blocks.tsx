@@ -4,8 +4,8 @@ import {
   DefaultProps,
   createPageBreakBlockConfig,
   StyledText,
-} from "@crispy43/blocknote-core";
-import { multiColumnSchema } from "@crispy43/blocknote-xl-multi-column";
+} from "@boutlet/blocknote-core";
+import { multiColumnSchema } from "@boutlet/blocknote-xl-multi-column";
 import { Image, Link, Path, Svg, Text, View } from "@react-pdf/renderer";
 import {
   BULLET_MARKER,

@@ -1,20 +1,20 @@
-import "@crispy43/blocknote-core/fonts/inter.css";
-import "@crispy43/blocknote-mantine/style.css";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import "@boutlet/blocknote-mantine/style.css";
 
 /**
  On Server Side, you can use the ServerBlockNoteEditor to render BlockNote documents to HTML. e.g.:
 
-  import { ServerBlockNoteEditor } from "@crispy43/blocknote-server-util";
+  import { ServerBlockNoteEditor } from "@boutlet/blocknote-server-util";
 
   const editor = ServerBlockNoteEditor.create();
   const html = await editor.blocksToFullHTML(document);
 
 You can then use render this HTML as a static page or send it to the client. Make sure to include the editor stylesheets:
   
-  import "@crispy43/blocknote-core/fonts/inter.css";
+  import "@boutlet/blocknote-core/fonts/inter.css";
   // Depending on the UI library you're using, you may want to use `react`, 
   // `mantine`, etc instead of `core`.
-  import "@crispy43/blocknote-core/style.css";
+  import "@boutlet/blocknote-core/style.css";
 
 This example has the HTML hard-coded, but shows at least how the document will be rendered when the appropriate style sheets are loaded.
  */

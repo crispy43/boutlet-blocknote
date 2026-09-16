@@ -20,7 +20,7 @@ export default defineConfig((conf) => ({
         : ({
             "@shared": path.resolve(__dirname, "../../shared/"),
             // load live from sources with live reload working
-            "@crispy43/blocknote-core": path.resolve(__dirname, "../core/src/"),
+            "@boutlet/blocknote-core": path.resolve(__dirname, "../core/src/"),
           } as Record<string, string>),
   },
   build: {
@@ -52,7 +52,7 @@ export default defineConfig((conf) => ({
           source.startsWith("react-dom/") ||
           source.startsWith("prosemirror-") ||
           source.startsWith("@tiptap/") ||
-          source.startsWith("@crispy43/blocknote-") ||
+          source.startsWith("@boutlet/blocknote-") ||
           source.startsWith("@shikijs/") ||
           source.startsWith("node:")
         );

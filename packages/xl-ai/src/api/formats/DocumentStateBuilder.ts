@@ -1,4 +1,4 @@
-import { Block, BlockNoteEditor } from "@crispy43/blocknote-core";
+import { Block, BlockNoteEditor } from "@boutlet/blocknote-core";
 import { AIRequest } from "../aiRequest/types.js";
 import {
   addCursorPosition,

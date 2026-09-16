@@ -5,7 +5,7 @@ import {
   PartialBlock,
   addNodeAndExtensionsToSpec,
   defaultProps,
-} from "@crispy43/blocknote-core";
+} from "@boutlet/blocknote-core";
 
 import { RiAlertFill } from "react-icons/ri";
 const values = {

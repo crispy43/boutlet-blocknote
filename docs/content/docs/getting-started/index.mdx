@@ -13,25 +13,25 @@ Getting started with BlockNote is quick and easy. Install the required packages 
 To install BlockNote with [NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm), run:
 
 ```console tab="npm"
-npm install @crispy43/blocknote-core @crispy43/blocknote-react @crispy43/blocknote-mantine
+npm install @boutlet/blocknote-core @boutlet/blocknote-react @boutlet/blocknote-mantine
 npm install @mantine/core @mantine/hooks @mantine/utils
 ```
 
 ```console tab="pnpm"
-pnpm add @crispy43/blocknote-core @crispy43/blocknote-react @crispy43/blocknote-mantine
+pnpm add @boutlet/blocknote-core @boutlet/blocknote-react @boutlet/blocknote-mantine
 npm install @mantine/core @mantine/hooks @mantine/utils
 ```
 
 ```console tab="bun"
-bun add @crispy43/blocknote-core @crispy43/blocknote-react @crispy43/blocknote-mantine
+bun add @boutlet/blocknote-core @boutlet/blocknote-react @boutlet/blocknote-mantine
 npm install @mantine/core @mantine/hooks @mantine/utils
 ```
 
 This guide uses the [Mantine](https://mantine.dev/) version of BlockNote's UI, which works great out-of-the-box. However, BlockNote provides multiple UI library options. Choose the one that best fits your project:
 
-- **[Mantine](/docs/getting-started/mantine)** (`@crispy43/blocknote-mantine`) - Recommended for new projects
-- **[Shadcn](/docs/getting-started/shadcn)** (`@crispy43/blocknote-shadcn`)
-- **[Ariakit](/docs/getting-started/ariakit)** (`@crispy43/blocknote-ariakit`)
+- **[Mantine](/docs/getting-started/mantine)** (`@boutlet/blocknote-mantine`) - Recommended for new projects
+- **[Shadcn](/docs/getting-started/shadcn)** (`@boutlet/blocknote-shadcn`)
+- **[Ariakit](/docs/getting-started/ariakit)** (`@boutlet/blocknote-ariakit`)
 
 ## Create an editor
 
@@ -39,13 +39,13 @@ The fastest way to get started with the BlockNote is by using the `useCreateBloc
 
 ```tsx
 import React from "react";
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
 // Or, you can use ariakit, shadcn, etc.
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
 // Default styles for the mantine editor
-import "@crispy43/blocknote-mantine/style.css";
+import "@boutlet/blocknote-mantine/style.css";
 // Include the included Inter font
-import "@crispy43/blocknote-core/fonts/inter.css";
+import "@boutlet/blocknote-core/fonts/inter.css";
 
 export default function MyEditor() {
   // Create a new editor instance

@@ -1,6 +1,6 @@
-import { mergeCSSClasses } from "@crispy43/blocknote-core";
-import { CommentsExtension } from "@crispy43/blocknote-core/comments";
-import { ThreadData } from "@crispy43/blocknote-core/comments";
+import { mergeCSSClasses } from "@boutlet/blocknote-core";
+import { CommentsExtension } from "@boutlet/blocknote-core/comments";
+import { ThreadData } from "@boutlet/blocknote-core/comments";
 import { FocusEvent, useCallback } from "react";
 
 import { useComponentsContext } from "../../editor/ComponentsContext.js";

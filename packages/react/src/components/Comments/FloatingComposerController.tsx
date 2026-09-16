@@ -5,8 +5,8 @@ import {
   DefaultStyleSchema,
   InlineContentSchema,
   StyleSchema,
-} from "@crispy43/blocknote-core";
-import { CommentsExtension } from "@crispy43/blocknote-core/comments";
+} from "@boutlet/blocknote-core";
+import { CommentsExtension } from "@boutlet/blocknote-core/comments";
 import { flip, offset, shift } from "@floating-ui/react";
 import { ComponentProps, FC, useMemo } from "react";
 

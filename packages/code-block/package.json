@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-code-block",
+  "name": "@boutlet/blocknote-code-block",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": false,
@@ -49,7 +49,7 @@
     "test-watch": "vitest watch"
   },
   "dependencies": {
-    "@crispy43/blocknote-core": "0.47.3",
+    "@boutlet/blocknote-core": "0.47.3",
     "@shikijs/core": "^3",
     "@shikijs/engine-javascript": "^3",
     "@shikijs/langs": "^3",
@@ -66,7 +66,7 @@
     "vitest": "^2.1.9"
   },
   "peerDependencies": {
-    "@crispy43/blocknote-core": "0.47.3"
+    "@boutlet/blocknote-core": "0.47.3"
   },
   "eslintConfig": {
     "extends": [

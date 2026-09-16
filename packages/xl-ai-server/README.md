@@ -21,4 +21,4 @@ Configure your environment variables according to `.env.example`.
 
 ## Client Usage
 
-use `createBlockNoteAIClient` from `@crispy43/blocknote-xl-ai` to create an API client to connect to the BlockNote AI Server / proxy.
+use `createBlockNoteAIClient` from `@boutlet/blocknote-xl-ai` to create an API client to connect to the BlockNote AI Server / proxy.

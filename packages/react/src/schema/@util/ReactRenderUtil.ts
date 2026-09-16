@@ -1,4 +1,4 @@
-import { BlockNoteEditor } from "@crispy43/blocknote-core";
+import { BlockNoteEditor } from "@boutlet/blocknote-core";
 import { flushSync } from "react-dom";
 import { Root, createRoot } from "react-dom/client";
 
@@ -20,7 +20,7 @@ export function renderToDOMSpec(
     );
   } else {
     // If no editor is provided, use a temporary root.
-    // This is currently only used for when we use ServerBlockNoteEditor (@crispy43/blocknote-server-util)
+    // This is currently only used for when we use ServerBlockNoteEditor (@boutlet/blocknote-server-util)
     // and without using `withReactContext`
 
     if (!editor?.headless) {

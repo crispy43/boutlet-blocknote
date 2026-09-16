@@ -1,5 +1,5 @@
 {
-  "name": "@crispy43/blocknote-xl-multi-column",
+  "name": "@boutlet/blocknote-xl-multi-column",
   "homepage": "https://github.com/crispy43/boutlet-blocknote",
   "private": false,
   "sideEffects": false,
@@ -51,8 +51,8 @@
     "clean": "rimraf dist && rimraf types"
   },
   "dependencies": {
-    "@crispy43/blocknote-core": "0.47.3",
-    "@crispy43/blocknote-react": "0.47.3",
+    "@boutlet/blocknote-core": "0.47.3",
+    "@boutlet/blocknote-react": "0.47.3",
     "@tiptap/core": "^3.13.0",
     "prosemirror-model": "^1.25.4",
     "prosemirror-state": "^1.4.4",

@@ -1,4 +1,4 @@
-import { BlockNoteEditor, getBlock } from "@crispy43/blocknote-core";
+import { BlockNoteEditor, getBlock } from "@boutlet/blocknote-core";
 import { Mapping } from "prosemirror-transform";
 import { updateToReplaceSteps } from "../../../../prosemirror/changeset.js";
 import {

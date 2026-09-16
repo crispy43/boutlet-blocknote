@@ -1,4 +1,4 @@
-import { LinkToolbarExtension } from "@crispy43/blocknote-core/extensions";
+import { LinkToolbarExtension } from "@boutlet/blocknote-core/extensions";
 import { RiLinkUnlink } from "react-icons/ri";
 
 import { useComponentsContext } from "../../../editor/ComponentsContext.js";

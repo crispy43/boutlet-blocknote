@@ -1,4 +1,4 @@
-import { SideMenuExtension } from "@crispy43/blocknote-core/extensions";
+import { SideMenuExtension } from "@boutlet/blocknote-core/extensions";
 import { ReactNode, useMemo } from "react";
 
 import { useComponentsContext } from "../../editor/ComponentsContext.js";

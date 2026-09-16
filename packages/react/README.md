@@ -30,10 +30,10 @@ See our homepage @ [https://www.blocknotejs.org](https://www.blocknotejs.org/) o
 [![npm version](https://badge.fury.io/js/%40blocknote%2Freact.svg)](https://badge.fury.io/js/%40blocknote%2Freact)
 
 ```typescript
-import { useCreateBlockNote } from "@crispy43/blocknote-react";
-import { BlockNoteView } from "@crispy43/blocknote-mantine";
-import "@crispy43/blocknote-core/fonts/inter.css";
-import "@crispy43/blocknote-mantine/style.css";
+import { useCreateBlockNote } from "@boutlet/blocknote-react";
+import { BlockNoteView } from "@boutlet/blocknote-mantine";
+import "@boutlet/blocknote-core/fonts/inter.css";
+import "@boutlet/blocknote-mantine/style.css";
 
 function App() {
   const editor = useCreateBlockNote();
@@ -42,7 +42,7 @@ function App() {
 }
 ```
 
-`@crispy43/blocknote-react` comes with a fully styled UI that makes it an instant, polished editor ready to use in your app.
+`@boutlet/blocknote-react` comes with a fully styled UI that makes it an instant, polished editor ready to use in your app.
 
 # Features
 
@@ -90,7 +90,7 @@ The codebase is automatically tested using Vitest and Playwright.
 
 BlockNote is 100% Open Source Software. The majority of BlockNote is licensed under the [MPL-2.0 license](LICENSE-MPL.txt), which allows you to use BlockNote in commercial (and closed-source) applications. If you make changes to the BlockNote source files, you're expected to publish these changes so the wider community can benefit as well. [Learn more](https://fossa.com/blog/open-source-software-licenses-101-mozilla-public-license-2-0/).
 
-The XL packages (source code in the `packages/xl-*` directories and published in NPM as `@crispy43/blocknote-xl-*`) are licensed under the GPL-3.0. If you cannot comply with this license and want to use the XL libraries, you'll need a commercial license. Refer to [our website](https://www.blocknotejs.org/pricing) for more information.
+The XL packages (source code in the `packages/xl-*` directories and published in NPM as `@boutlet/blocknote-xl-*`) are licensed under the GPL-3.0. If you cannot comply with this license and want to use the XL libraries, you'll need a commercial license. Refer to [our website](https://www.blocknotejs.org/pricing) for more information.
 
 # Credits ❤️
 
