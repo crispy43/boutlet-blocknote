@@ -19,3 +19,32 @@ overrides:
   "@tiptap/pm": "^3.0.0"
 # Allow nx release publish when PATH pnpm differs from packageManager.
 pmOnFail: ignore
+# pnpm 10.x (packageManager pin)
+onlyBuiltDependencies:
+  - "@parcel/watcher"
+  - "@sentry/cli"
+  - "@tailwindcss/oxide"
+  - "better-sqlite3"
+  - "canvas"
+  - "esbuild"
+  - "msw"
+  - "nx"
+  - "unrs-resolver"
+ignoredBuiltDependencies:
+  - "sharp"
+  - "workerd"
+# pnpm 11+ ignores onlyBuiltDependencies; this map is the replacement.
+allowBuilds:
+  "@parcel/watcher": true
+  "@sentry/cli": true
+  "@tailwindcss/oxide": true
+  better-sqlite3: true
+  canvas: true
+  esbuild: true
+  msw: true
+  nx: true
+  unrs-resolver: true
+  sharp: false
+  workerd: false
+patchedDependencies:
+  nx@22.5.4: patches/nx@22.5.4.patch
