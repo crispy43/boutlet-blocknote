@@ -1,13 +1,13 @@
 {
   "name": "@boutlet/blocknote-mantine",
-  "homepage": "https://github.com/crispy43/boutlet-blocknote",
+  "homepage": "https://github.com/boutlet/boutlet-blocknote",
   "private": false,
   "sideEffects": [
     "*.css"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/crispy43/boutlet-blocknote.git",
+    "url": "git+https://github.com/boutlet/boutlet-blocknote.git",
     "directory": "packages/mantine"
   },
   "license": "MPL-2.0",

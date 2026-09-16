@@ -1,6 +1,6 @@
 {
   "name": "@boutlet/blocknote-shared",
-  "homepage": "https://github.com/crispy43/boutlet-blocknote",
+  "homepage": "https://github.com/boutlet/boutlet-blocknote",
   "private": true,
   "version": "0.30.0",
   "files": [

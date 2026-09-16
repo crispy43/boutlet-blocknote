@@ -1,11 +1,11 @@
 {
   "name": "@boutlet/blocknote-xl-docx-exporter",
-  "homepage": "https://github.com/crispy43/boutlet-blocknote",
+  "homepage": "https://github.com/boutlet/boutlet-blocknote",
   "private": false,
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/crispy43/boutlet-blocknote.git",
+    "url": "git+https://github.com/boutlet/boutlet-blocknote.git",
     "directory": "packages/xl-docx-exporter"
   },
   "license": "GPL-3.0 OR PROPRIETARY",

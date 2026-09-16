@@ -1,10 +1,10 @@
 {
   "name": "@boutlet/blocknote-dev-scripts",
-  "homepage": "https://github.com/crispy43/boutlet-blocknote",
+  "homepage": "https://github.com/boutlet/boutlet-blocknote",
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/crispy43/boutlet-blocknote.git",
+    "url": "git+https://github.com/boutlet/boutlet-blocknote.git",
     "directory": "packages/dev-scripts"
   },
   "license": "MPL-2.0",
