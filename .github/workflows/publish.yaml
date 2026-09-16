@@ -72,5 +72,7 @@ jobs:
         run: pnpm exec nx report
 
       - name: Publish packages
-        # Ensure npm 11.5.1 or later for trusted publishing
-        run: npm install -g npm@latest && pnpm exec nx release publish --access public
+        run: >-
+          pnpm exec nx release publish
+          --projects=@boutlet/blocknote-core,@boutlet/blocknote-react,@boutlet/blocknote-mantine,@boutlet/blocknote-code-block
+          --access public
