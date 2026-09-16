@@ -2,7 +2,12 @@
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
   "parallel": 6,
   "release": {
-    "projects": ["packages/*"],
+    "projects": [
+      "@boutlet/blocknote-core",
+      "@boutlet/blocknote-react",
+      "@boutlet/blocknote-mantine",
+      "@boutlet/blocknote-code-block"
+    ],
     "version": {
       "preVersionCommand": "pnpm exec nx run-many -t build",
       "conventionalCommits": true,

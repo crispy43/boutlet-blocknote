@@ -9,13 +9,18 @@ overrides:
   '@tiptap/core': ^3.0.0
   '@tiptap/pm': ^3.0.0
 
+patchedDependencies:
+  nx@22.5.4:
+    hash: 5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd
+    path: patches/nx@22.5.4.patch
+
 importers:
 
   .:
     devDependencies:
       '@nx/js':
         specifier: 22.5.4
-        version: 22.5.4(@babel/traverse@7.29.0)(nx@22.5.4)
+        version: 22.5.4(@babel/traverse@7.29.0)(nx@22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd))
       '@typescript-eslint/eslint-plugin':
         specifier: ^5.62.0
         version: 5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)
@@ -39,7 +44,7 @@ importers:
         version: 10.5.0
       nx:
         specifier: 22.5.4
-        version: 22.5.4
+        version: 22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd)
       prettier:
         specifier: ^3.6.2
         version: 3.6.2
@@ -19773,18 +19778,18 @@ snapshots:
 
   '@nolyfill/is-core-module@1.0.39': {}
 
-  '@nx/devkit@22.5.4(nx@22.5.4)':
+  '@nx/devkit@22.5.4(nx@22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd))':
     dependencies:
       '@zkochan/js-yaml': 0.0.7
       ejs: 3.1.10
       enquirer: 2.3.6
       minimatch: 10.2.4
-      nx: 22.5.4
+      nx: 22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd)
       semver: 7.7.3
       tslib: 2.8.1
       yargs-parser: 21.1.1
 
-  '@nx/js@22.5.4(@babel/traverse@7.29.0)(nx@22.5.4)':
+  '@nx/js@22.5.4(@babel/traverse@7.29.0)(nx@22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd))':
     dependencies:
       '@babel/core': 7.28.4
       '@babel/plugin-proposal-decorators': 7.28.0(@babel/core@7.28.4)
@@ -19793,7 +19798,7 @@ snapshots:
       '@babel/preset-env': 7.28.3(@babel/core@7.28.4)
       '@babel/preset-typescript': 7.27.1(@babel/core@7.28.4)
       '@babel/runtime': 7.28.6
-      '@nx/devkit': 22.5.4(nx@22.5.4)
+      '@nx/devkit': 22.5.4(nx@22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd))
       '@nx/workspace': 22.5.4
       '@zkochan/js-yaml': 0.0.7
       babel-plugin-const-enum: 1.2.0(@babel/core@7.28.4)
@@ -19852,11 +19857,11 @@ snapshots:
 
   '@nx/workspace@22.5.4':
     dependencies:
-      '@nx/devkit': 22.5.4(nx@22.5.4)
+      '@nx/devkit': 22.5.4(nx@22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd))
       '@zkochan/js-yaml': 0.0.7
       chalk: 4.1.2
       enquirer: 2.3.6
-      nx: 22.5.4
+      nx: 22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd)
       picomatch: 4.0.2
       semver: 7.7.3
       tslib: 2.8.1
@@ -27180,7 +27185,7 @@ snapshots:
 
   nwsapi@2.2.22: {}
 
-  nx@22.5.4:
+  nx@22.5.4(patch_hash=5a7ed58b31050676bfcef0f72e2178ae8dcf8474e40c91d2aa11411b7adb3ebd):
     dependencies:
       '@napi-rs/wasm-runtime': 0.2.4
       '@yarnpkg/lockfile': 1.1.0

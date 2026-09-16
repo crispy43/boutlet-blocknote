@@ -1,0 +1,16 @@
+diff --git a/src/utils/package-manager.js b/src/utils/package-manager.js
+index a0b3bd8f15458253e06f193c084bf1fee6f216bc..06a3f8cba6de32d2e4f99c132b97539f584dcf23 100644
+--- a/src/utils/package-manager.js
++++ b/src/utils/package-manager.js
+@@ -150,7 +150,10 @@ function getPackageManagerCommand(packageManager = detectPackageManager(), root
+                 includeDoubleDashBeforeArgs = (0, semver_1.lt)(pnpmVersion, '7.0.0');
+                 // Support for --@scope:registry was added in pnpm v10.5.0 and backported to v9.15.7.
+                 // Versions >=10.0.0 and <10.5.0 do NOT support this CLI option.
+-                allowRegistryConfigKey = (0, semver_1.satisfies)(pnpmVersion, '>=9.15.7 <10.0.0 || >=10.5.0');
++                // pnpm v12 dropped --@scope:registry on `publish`. Always pass --registry instead:
++                // Nx reads the version from package.json's packageManager field, which can disagree
++                // with the `pnpm` binary actually invoked by execSync.
++                allowRegistryConfigKey = false;
+             }
+             catch {
+                 modernPnpm = true;
